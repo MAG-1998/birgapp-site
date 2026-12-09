@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Birgapp: several Telegram accounts in one inbox</title>
-<meta name="description" content="Birgapp puts several Telegram accounts in one inbox. An unofficial app that uses the Telegram API. In testing: not in Google Play or the App Store yet.">
+<title>Birgapp: one inbox for all your messengers</title>
+<meta name="description" content="Birgapp’s aim is one inbox for all your messengers. Today it works with Telegram: several accounts in one inbox. An unofficial app that uses the Telegram API. In testing: not in Google Play or the App Store yet.">
 <meta name="theme-color" content="#F4EFE4">
 <meta name="color-scheme" content="only light">
+<script>if (matchMedia('(prefers-reduced-motion: no-preference)').matches && 'IntersectionObserver' in window) document.documentElement.classList.add('motion');</script>
 <link rel="canonical" href="https://birgapp.uz/">
 <link rel="alternate" hreflang="en" href="https://birgapp.uz/">
 <link rel="alternate" hreflang="ru" href="https://birgapp.uz/ru/">
@@ -14,8 +15,8 @@
 <link rel="alternate" hreflang="x-default" href="https://birgapp.uz/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Birgapp">
-<meta property="og:title" content="Birgapp: several Telegram accounts in one inbox">
-<meta property="og:description" content="Birgapp puts several Telegram accounts in one inbox. An unofficial app that uses the Telegram API. In testing: not in Google Play or the App Store yet.">
+<meta property="og:title" content="Birgapp: one inbox for all your messengers">
+<meta property="og:description" content="Birgapp’s aim is one inbox for all your messengers. Today it works with Telegram: several accounts in one inbox. An unofficial app that uses the Telegram API. In testing: not in Google Play or the App Store yet.">
 <meta property="og:url" content="https://birgapp.uz/">
 <link rel="icon" href="/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/site.css">
@@ -55,9 +56,9 @@
   <section class="hero" aria-labelledby="hero-h">
     <div class="wrap grid">
       <div class="hero-text">
-        <p class="label">Unofficial app using the Telegram API</p>
-        <h1 id="hero-h"><span>Several Telegram</span> <span>accounts in</span> <em>one inbox</em></h1>
-        <p class="lede">Birgapp puts several Telegram accounts in one inbox, so you can read and reply from all of them in one place.</p>
+        <p class="label">Starting with Telegram</p>
+        <h1 id="hero-h"><span>All your</span> <span>messengers,</span> <em>one inbox</em></h1>
+        <p class="lede">Birgapp’s aim is one place for every conversation, whichever app it comes from. Today it works with Telegram: several accounts in one inbox. Other messaging services are planned.</p>
         <p class="notice"><strong>Birgapp is an unofficial app that uses the Telegram API and is part of the Telegram ecosystem.</strong> It is not made by Telegram and is not affiliated with or endorsed by Telegram.</p>
         <dl class="coming">
           <dt class="label">Status</dt>
@@ -67,11 +68,14 @@
       <figure class="hero-figure fig--crop">
         <div class="stand">
           <div class="phone phone--lg" style="--crop: 500">
-            <picture>
+            <div class="screen">
+              <picture>
                 <source type="image/webp" srcset="/img/inbox.webp 1x, /img/inbox-2x.webp 2x, /img/inbox-3x.webp 3x">
                 <img src="/img/inbox.png" width="393" height="852" fetchpriority="high" decoding="async"
                      alt="The Birgapp inbox. Under the search field is a row of accounts: All accounts, Main, Studio and Shop. Below it is one list of chats from all three accounts; each chat's picture carries a small badge of the account it belongs to.">
               </picture>
+              <span class="marks" aria-hidden="true"><i style="--x: 60; --y: 324; --i: 0"></i><i style="--x: 60; --y: 401; --i: 1"></i><i style="--x: 60; --y: 478; --i: 2"></i><i style="--x: 60; --y: 555; --i: 3"></i><i style="--x: 60; --y: 632; --i: 4"></i><i style="--x: 60; --y: 709; --i: 5"></i></span>
+            </div>
           </div>
         </div>
         <figcaption><span class="fig-no">Fig. 1</span>The inbox. Chats from three accounts in one list, each marked with the badge of its account.</figcaption>
@@ -79,11 +83,34 @@
     </div>
   </section>
 
-  <section class="section" id="what" aria-labelledby="what-h">
+  <section class="section mission" id="mission" aria-labelledby="mission-h">
     <div class="wrap">
       <header class="section-head grid">
         <p class="section-no" aria-hidden="true">01</p>
-        <h2 id="what-h">What you can do</h2>
+        <h2 id="mission-h">The mission</h2>
+      </header>
+      <div class="mission-body grid">
+        <p class="statement">People’s conversations are spread over several apps and several accounts. Birgapp brings them into <em>one inbox</em>, with one private history kept on your phone.</p>
+        <ol class="track">
+          <li class="track-now">
+            <span class="label">Where we are</span>
+            <p>Telegram today: several accounts in one inbox.</p>
+          </li>
+          <li class="track-next">
+            <span class="label">What comes next</span>
+            <p>Other messaging services, one at a time, each only when it can be done properly.</p>
+          </li>
+        </ol>
+        <p class="name-note">The name is Uzbek: <em>bir</em>, one, and <em>gap</em>, talk.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="what" aria-labelledby="what-h">
+    <div class="wrap">
+      <header class="section-head grid">
+        <p class="section-no" aria-hidden="true">02</p>
+        <h2 id="what-h">What you can do today</h2>
         <p class="standfirst">Birgapp works with Telegram accounts. It adds accounts that already exist; it does not create new ones.</p>
       </header>
 
@@ -205,7 +232,7 @@
   <section class="section privacy" id="privacy" aria-labelledby="privacy-h">
     <div class="wrap">
       <header class="section-head grid">
-        <p class="section-no" aria-hidden="true">02</p>
+        <p class="section-no" aria-hidden="true">03</p>
         <h2 id="privacy-h">Your privacy</h2>
       </header>
       <div class="privacy-body grid">
@@ -213,7 +240,7 @@
         <figure class="route">
           <div class="route-draw" role="img" aria-label="Diagram: your phone talks directly to Telegram.">
             <span class="node">Your phone</span>
-            <span class="wire"></span>
+            <span class="wire"><span class="spark"></span></span>
             <span class="node">Telegram</span>
           </div>
           <figcaption><span class="fig-no">Fig. 6</span>There is no Birgapp server for your messages.</figcaption>
@@ -236,7 +263,7 @@
   <section class="section" id="money" aria-labelledby="money-h">
     <div class="wrap">
       <header class="section-head grid">
-        <p class="section-no" aria-hidden="true">03</p>
+        <p class="section-no" aria-hidden="true">04</p>
         <h2 id="money-h">How Birgapp makes money</h2>
       </header>
       <div class="money-body grid">
@@ -249,13 +276,17 @@
   <section class="section" id="questions" aria-labelledby="questions-h">
     <div class="wrap">
       <header class="section-head grid">
-        <p class="section-no" aria-hidden="true">04</p>
+        <p class="section-no" aria-hidden="true">05</p>
         <h2 id="questions-h">Plain questions</h2>
       </header>
       <div class="qa">
         <div>
           <h3>Is it official?</h3>
           <p>No. Birgapp is an unofficial app that uses the Telegram API and is part of the Telegram ecosystem. It is not made by Telegram and is not affiliated with or endorsed by Telegram.</p>
+        </div>
+        <div>
+          <h3>Which messengers work today?</h3>
+          <p>Telegram. Other messaging services are planned, and this page will say so when one is ready.</p>
         </div>
         <div>
           <h3>Can I report a message or block someone?</h3>
@@ -284,7 +315,7 @@
         <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" rx="27" fill="#fff"/><path d="M24 60A36 36 0 1 1 60 96H26A2 2 0 0 1 24 94z" fill="#28BFAA"/><path d="M51 53.88L65 41V80" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <span class="brand-name">Birgapp</span>
       </a>
-        <p class="tagline">Several Telegram accounts in one inbox.</p>
+        <p class="tagline">One inbox for all your messengers, starting with Telegram.</p>
       </div>
       <div class="c-col">
         <span class="label">Made by</span>
@@ -316,5 +347,35 @@
     </div>
   </div>
 </footer>
+<script>
+(() => {
+  const root = document.documentElement;
+  if (!root.classList.contains('motion')) return;
+  const seen = new IntersectionObserver((entries) => {
+    let n = 0;
+    for (const e of entries) {
+      if (!e.isIntersecting) continue;
+      e.target.style.setProperty('--rv-d', Math.min(n++, 4) * 90 + 'ms');
+      e.target.classList.add('in');
+      seen.unobserve(e.target);
+    }
+  }, { rootMargin: '0px 0px -8% 0px' });
+  for (const el of document.querySelectorAll(".section-head, .mission-body > *, .spread-a .item, .spread-a .fig, .margin-note, .history .item, .history .fig, .pair > *, .langs > *, .privacy-body .statement, .route, .facts li, .more, .money-body > *, .qa > div")) {
+    el.classList.add('rv');
+    seen.observe(el);
+  }
+  // At the end of the page, whatever has not come in yet comes in (a block in the last strip
+  // of the screen would otherwise wait for a scroll that cannot happen).
+  const end = () => {
+    if (innerHeight + scrollY < document.documentElement.scrollHeight - 4) return;
+    for (const el of document.querySelectorAll('.rv:not(.in)')) { el.classList.add('in'); seen.unobserve(el); }
+    removeEventListener('scroll', end);
+    removeEventListener('resize', end);
+  };
+  addEventListener('scroll', end, { passive: true });
+  addEventListener('resize', end);
+  end();
+})();
+</script>
 </body>
 </html>

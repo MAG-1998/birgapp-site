@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Birgapp: несколько аккаунтов Telegram в одном окне</title>
-<meta name="description" content="Birgapp собирает несколько аккаунтов Telegram в одном окне. Неофициальное приложение, которое использует Telegram API. Тестируется: в Google Play и App Store его пока нет.">
+<title>Birgapp: все мессенджеры в одном окне</title>
+<meta name="description" content="Цель Birgapp — одно окно для всех ваших мессенджеров. Сейчас приложение работает с Telegram: несколько аккаунтов в одном окне. Неофициальное приложение, которое использует Telegram API. Тестируется: в Google Play и App Store его пока нет.">
 <meta name="theme-color" content="#F4EFE4">
 <meta name="color-scheme" content="only light">
+<script>if (matchMedia('(prefers-reduced-motion: no-preference)').matches && 'IntersectionObserver' in window) document.documentElement.classList.add('motion');</script>
 <link rel="canonical" href="https://birgapp.uz/ru/">
 <link rel="alternate" hreflang="en" href="https://birgapp.uz/">
 <link rel="alternate" hreflang="ru" href="https://birgapp.uz/ru/">
@@ -14,8 +15,8 @@
 <link rel="alternate" hreflang="x-default" href="https://birgapp.uz/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Birgapp">
-<meta property="og:title" content="Birgapp: несколько аккаунтов Telegram в одном окне">
-<meta property="og:description" content="Birgapp собирает несколько аккаунтов Telegram в одном окне. Неофициальное приложение, которое использует Telegram API. Тестируется: в Google Play и App Store его пока нет.">
+<meta property="og:title" content="Birgapp: все мессенджеры в одном окне">
+<meta property="og:description" content="Цель Birgapp — одно окно для всех ваших мессенджеров. Сейчас приложение работает с Telegram: несколько аккаунтов в одном окне. Неофициальное приложение, которое использует Telegram API. Тестируется: в Google Play и App Store его пока нет.">
 <meta property="og:url" content="https://birgapp.uz/ru/">
 <link rel="icon" href="/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/site.css">
@@ -55,9 +56,9 @@
   <section class="hero" aria-labelledby="hero-h">
     <div class="wrap grid">
       <div class="hero-text">
-        <p class="label">Неофициальный клиент на Telegram API</p>
-        <h1 id="hero-h"><span>Несколько</span> <span>аккаунтов</span> <span>Telegram</span> <em>в одном окне</em></h1>
-        <p class="lede">Birgapp собирает несколько аккаунтов Telegram в одном окне, чтобы вы могли читать сообщения и отвечать со всех аккаунтов в одном месте.</p>
+        <p class="label">Начинаем с Telegram</p>
+        <h1 id="hero-h"><span>Все ваши</span> <span>мессенджеры</span> <em>в одном окне</em></h1>
+        <p class="lede">Цель Birgapp — одно место для всех ваших переписок, из какого бы приложения они ни приходили. Сейчас Birgapp работает с Telegram: несколько аккаунтов в одном окне. Другие мессенджеры — в планах.</p>
         <p class="notice"><strong>Birgapp — неофициальное приложение, которое использует Telegram API и является частью экосистемы Telegram.</strong> Его разработала не компания Telegram, оно не связано с Telegram и не одобрено Telegram.</p>
         <dl class="coming">
           <dt class="label">Статус</dt>
@@ -67,11 +68,14 @@
       <figure class="hero-figure fig--crop">
         <div class="stand">
           <div class="phone phone--lg" style="--crop: 500">
-            <picture>
+            <div class="screen">
+              <picture>
                 <source type="image/webp" srcset="/img/inbox.webp 1x, /img/inbox-2x.webp 2x, /img/inbox-3x.webp 3x">
                 <img src="/img/inbox.png" width="393" height="852" fetchpriority="high" decoding="async"
                      alt="Общий список чатов в Birgapp, интерфейс на английском. Под строкой поиска — ряд аккаунтов: All accounts («Все аккаунты»), Main, Studio и Shop. Ниже — один список чатов всех трёх аккаунтов; на картинке каждого чата стоит маленький значок аккаунта, к которому он относится.">
               </picture>
+              <span class="marks" aria-hidden="true"><i style="--x: 60; --y: 324; --i: 0"></i><i style="--x: 60; --y: 401; --i: 1"></i><i style="--x: 60; --y: 478; --i: 2"></i><i style="--x: 60; --y: 555; --i: 3"></i><i style="--x: 60; --y: 632; --i: 4"></i><i style="--x: 60; --y: 709; --i: 5"></i></span>
+            </div>
           </div>
         </div>
         <figcaption><span class="fig-no">Рис. 1</span>Общий список. Чаты трёх аккаунтов в одном списке, на каждом — значок его аккаунта.</figcaption>
@@ -79,11 +83,34 @@
     </div>
   </section>
 
-  <section class="section" id="what" aria-labelledby="what-h">
+  <section class="section mission" id="mission" aria-labelledby="mission-h">
     <div class="wrap">
       <header class="section-head grid">
         <p class="section-no" aria-hidden="true">01</p>
-        <h2 id="what-h">Что можно делать</h2>
+        <h2 id="mission-h">Наша цель</h2>
+      </header>
+      <div class="mission-body grid">
+        <p class="statement">Переписки людей разбросаны по разным приложениям и аккаунтам. Birgapp собирает их <em>в одном окне</em>, с одной личной историей, которая хранится на вашем телефоне.</p>
+        <ol class="track">
+          <li class="track-now">
+            <span class="label">Где мы сейчас</span>
+            <p>Сейчас — Telegram: несколько аккаунтов в одном окне.</p>
+          </li>
+          <li class="track-next">
+            <span class="label">Что дальше</span>
+            <p>Другие мессенджеры — по одному, и каждый только тогда, когда его получится сделать как следует.</p>
+          </li>
+        </ol>
+        <p class="name-note">Название узбекское: <em>bir</em> значит «один», <em>gap</em> — «разговор».</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="what" aria-labelledby="what-h">
+    <div class="wrap">
+      <header class="section-head grid">
+        <p class="section-no" aria-hidden="true">02</p>
+        <h2 id="what-h">Что можно делать уже сейчас</h2>
         <p class="standfirst">Birgapp работает с аккаунтами Telegram. Приложение добавляет уже существующие аккаунты и не создаёт новые.</p>
       </header>
 
@@ -205,7 +232,7 @@
   <section class="section privacy" id="privacy" aria-labelledby="privacy-h">
     <div class="wrap">
       <header class="section-head grid">
-        <p class="section-no" aria-hidden="true">02</p>
+        <p class="section-no" aria-hidden="true">03</p>
         <h2 id="privacy-h">Ваша конфиденциальность</h2>
       </header>
       <div class="privacy-body grid">
@@ -213,7 +240,7 @@
         <figure class="route">
           <div class="route-draw" role="img" aria-label="Схема: ваш телефон связывается с Telegram напрямую.">
             <span class="node">Ваш телефон</span>
-            <span class="wire"></span>
+            <span class="wire"><span class="spark"></span></span>
             <span class="node">Telegram</span>
           </div>
           <figcaption><span class="fig-no">Рис. 6</span>Сервера Birgapp для ваших сообщений нет.</figcaption>
@@ -236,7 +263,7 @@
   <section class="section" id="money" aria-labelledby="money-h">
     <div class="wrap">
       <header class="section-head grid">
-        <p class="section-no" aria-hidden="true">03</p>
+        <p class="section-no" aria-hidden="true">04</p>
         <h2 id="money-h">На чём зарабатывает Birgapp</h2>
       </header>
       <div class="money-body grid">
@@ -249,13 +276,17 @@
   <section class="section" id="questions" aria-labelledby="questions-h">
     <div class="wrap">
       <header class="section-head grid">
-        <p class="section-no" aria-hidden="true">04</p>
+        <p class="section-no" aria-hidden="true">05</p>
         <h2 id="questions-h">Простые вопросы</h2>
       </header>
       <div class="qa">
         <div>
           <h3>Это официальное приложение?</h3>
           <p>Нет. Birgapp — неофициальное приложение, которое использует Telegram API и является частью экосистемы Telegram. Его разработала не компания Telegram, оно не связано с Telegram и не одобрено Telegram.</p>
+        </div>
+        <div>
+          <h3>Какие мессенджеры работают уже сейчас?</h3>
+          <p>Telegram. Другие мессенджеры — в планах; когда один из них будет готов, об этом будет написано на этой странице.</p>
         </div>
         <div>
           <h3>Можно ли пожаловаться на сообщение или заблокировать человека?</h3>
@@ -284,7 +315,7 @@
         <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" rx="27" fill="#fff"/><path d="M24 60A36 36 0 1 1 60 96H26A2 2 0 0 1 24 94z" fill="#28BFAA"/><path d="M51 53.88L65 41V80" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <span class="brand-name">Birgapp</span>
       </a>
-        <p class="tagline">Несколько аккаунтов Telegram в одном окне.</p>
+        <p class="tagline">Одно окно для всех мессенджеров. Начинаем с Telegram.</p>
       </div>
       <div class="c-col">
         <span class="label">Разработчик</span>
@@ -316,5 +347,35 @@
     </div>
   </div>
 </footer>
+<script>
+(() => {
+  const root = document.documentElement;
+  if (!root.classList.contains('motion')) return;
+  const seen = new IntersectionObserver((entries) => {
+    let n = 0;
+    for (const e of entries) {
+      if (!e.isIntersecting) continue;
+      e.target.style.setProperty('--rv-d', Math.min(n++, 4) * 90 + 'ms');
+      e.target.classList.add('in');
+      seen.unobserve(e.target);
+    }
+  }, { rootMargin: '0px 0px -8% 0px' });
+  for (const el of document.querySelectorAll(".section-head, .mission-body > *, .spread-a .item, .spread-a .fig, .margin-note, .history .item, .history .fig, .pair > *, .langs > *, .privacy-body .statement, .route, .facts li, .more, .money-body > *, .qa > div")) {
+    el.classList.add('rv');
+    seen.observe(el);
+  }
+  // At the end of the page, whatever has not come in yet comes in (a block in the last strip
+  // of the screen would otherwise wait for a scroll that cannot happen).
+  const end = () => {
+    if (innerHeight + scrollY < document.documentElement.scrollHeight - 4) return;
+    for (const el of document.querySelectorAll('.rv:not(.in)')) { el.classList.add('in'); seen.unobserve(el); }
+    removeEventListener('scroll', end);
+    removeEventListener('resize', end);
+  };
+  addEventListener('scroll', end, { passive: true });
+  addEventListener('resize', end);
+  end();
+})();
+</script>
 </body>
 </html>

@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Birgapp: bir nechta Telegram akkaunti bir joyda</title>
-<meta name="description" content="Birgapp bir nechta Telegram akkauntini bitta ro‘yxatga jamlaydi. Telegram API’dan foydalanadigan norasmiy ilova. Sinovda: hali Google Play’da ham, App Store’da ham yo‘q.">
+<title>Birgapp: barcha messenjerlaringiz bir joyda</title>
+<meta name="description" content="Birgapp’ning maqsadi — barcha messenjerlaringiz uchun bitta oyna. Hozir u Telegram bilan ishlaydi: bir nechta akkaunt bitta ro‘yxatda. Telegram API’dan foydalanadigan norasmiy ilova. Sinovda: hali Google Play’da ham, App Store’da ham yo‘q.">
 <meta name="theme-color" content="#F4EFE4">
 <meta name="color-scheme" content="only light">
+<script>if (matchMedia('(prefers-reduced-motion: no-preference)').matches && 'IntersectionObserver' in window) document.documentElement.classList.add('motion');</script>
 <link rel="canonical" href="https://birgapp.uz/uz/">
 <link rel="alternate" hreflang="en" href="https://birgapp.uz/">
 <link rel="alternate" hreflang="ru" href="https://birgapp.uz/ru/">
@@ -14,8 +15,8 @@
 <link rel="alternate" hreflang="x-default" href="https://birgapp.uz/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Birgapp">
-<meta property="og:title" content="Birgapp: bir nechta Telegram akkaunti bir joyda">
-<meta property="og:description" content="Birgapp bir nechta Telegram akkauntini bitta ro‘yxatga jamlaydi. Telegram API’dan foydalanadigan norasmiy ilova. Sinovda: hali Google Play’da ham, App Store’da ham yo‘q.">
+<meta property="og:title" content="Birgapp: barcha messenjerlaringiz bir joyda">
+<meta property="og:description" content="Birgapp’ning maqsadi — barcha messenjerlaringiz uchun bitta oyna. Hozir u Telegram bilan ishlaydi: bir nechta akkaunt bitta ro‘yxatda. Telegram API’dan foydalanadigan norasmiy ilova. Sinovda: hali Google Play’da ham, App Store’da ham yo‘q.">
 <meta property="og:url" content="https://birgapp.uz/uz/">
 <link rel="icon" href="/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/site.css">
@@ -55,9 +56,9 @@
   <section class="hero" aria-labelledby="hero-h">
     <div class="wrap grid">
       <div class="hero-text">
-        <p class="label">Telegram API asosidagi norasmiy ilova</p>
-        <h1 id="hero-h"><span>Bir nechta</span> <span>Telegram akkaunti</span> <em>bir joyda</em></h1>
-        <p class="lede">Birgapp bir nechta Telegram akkauntini bitta ro‘yxatga jamlaydi, shunda barchasidagi xabarlarni bir joyda o‘qib, ularga javob berishingiz mumkin.</p>
+        <p class="label">Telegram’dan boshlaymiz</p>
+        <h1 id="hero-h"><span>Barcha</span> <span>messenjerlar</span> <em>bir joyda</em></h1>
+        <p class="lede">Birgapp’ning maqsadi — qaysi ilovadan kelishidan qat’i nazar, barcha suhbatlaringiz uchun bitta joy. Hozir u Telegram bilan ishlaydi: bir nechta akkaunt bitta ro‘yxatda. Boshqa messenjerlar ham rejalashtirilgan.</p>
         <p class="notice"><strong>Birgapp — Telegram API’dan foydalanadigan va Telegram ekotizimining bir qismi bo‘lgan norasmiy ilova.</strong> Uni Telegram yaratmagan, u Telegram bilan bog‘liq emas va Telegram tomonidan ma’qullanmagan.</p>
         <dl class="coming">
           <dt class="label">Holati</dt>
@@ -67,11 +68,14 @@
       <figure class="hero-figure fig--crop">
         <div class="stand">
           <div class="phone phone--lg" style="--crop: 500">
-            <picture>
+            <div class="screen">
+              <picture>
                 <source type="image/webp" srcset="/img/inbox.webp 1x, /img/inbox-2x.webp 2x, /img/inbox-3x.webp 3x">
                 <img src="/img/inbox.png" width="393" height="852" fetchpriority="high" decoding="async"
                      alt="Birgapp’dagi umumiy chatlar ro‘yxati, interfeys ingliz tilida. Qidiruv maydoni ostida akkauntlar qatori: All accounts (barcha akkauntlar), Main, Studio va Shop. Uning ostida uchala akkauntning chatlari bitta ro‘yxatda; har bir chatning rasmida u tegishli bo‘lgan akkauntning kichik belgisi bor.">
               </picture>
+              <span class="marks" aria-hidden="true"><i style="--x: 60; --y: 324; --i: 0"></i><i style="--x: 60; --y: 401; --i: 1"></i><i style="--x: 60; --y: 478; --i: 2"></i><i style="--x: 60; --y: 555; --i: 3"></i><i style="--x: 60; --y: 632; --i: 4"></i><i style="--x: 60; --y: 709; --i: 5"></i></span>
+            </div>
           </div>
         </div>
         <figcaption><span class="fig-no">1-rasm</span>Umumiy ro‘yxat. Uchta akkauntning chatlari bitta ro‘yxatda, har birida o‘z akkauntining belgisi bor.</figcaption>
@@ -79,11 +83,34 @@
     </div>
   </section>
 
-  <section class="section" id="what" aria-labelledby="what-h">
+  <section class="section mission" id="mission" aria-labelledby="mission-h">
     <div class="wrap">
       <header class="section-head grid">
         <p class="section-no" aria-hidden="true">01</p>
-        <h2 id="what-h">Nimalar qilish mumkin</h2>
+        <h2 id="mission-h">Maqsadimiz</h2>
+      </header>
+      <div class="mission-body grid">
+        <p class="statement">Odamlarning suhbatlari bir nechta ilova va akkauntlarga tarqalib ketgan. Birgapp ularni <em>bitta ro‘yxatga</em> jamlaydi, shaxsiy tarixni esa telefoningizda saqlaydi.</p>
+        <ol class="track">
+          <li class="track-now">
+            <span class="label">Hozir qayerdamiz</span>
+            <p>Hozircha Telegram: bir nechta akkaunt bitta ro‘yxatda.</p>
+          </li>
+          <li class="track-next">
+            <span class="label">Keyingi qadam</span>
+            <p>Boshqa messenjerlar — birin-ketin, har biri faqat uni puxta qilish mumkin bo‘lgandagina.</p>
+          </li>
+        </ol>
+        <p class="name-note">Nomi ikki o‘zbekcha so‘zdan olingan: <em>bir</em> va <em>gap</em>, ya’ni bitta suhbat.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="what" aria-labelledby="what-h">
+    <div class="wrap">
+      <header class="section-head grid">
+        <p class="section-no" aria-hidden="true">02</p>
+        <h2 id="what-h">Hozir nimalar qilish mumkin</h2>
         <p class="standfirst">Birgapp Telegram akkauntlari bilan ishlaydi. U mavjud akkauntlarni qo‘shadi; yangi akkaunt yaratmaydi.</p>
       </header>
 
@@ -205,7 +232,7 @@
   <section class="section privacy" id="privacy" aria-labelledby="privacy-h">
     <div class="wrap">
       <header class="section-head grid">
-        <p class="section-no" aria-hidden="true">02</p>
+        <p class="section-no" aria-hidden="true">03</p>
         <h2 id="privacy-h">Maxfiyligingiz</h2>
       </header>
       <div class="privacy-body grid">
@@ -213,7 +240,7 @@
         <figure class="route">
           <div class="route-draw" role="img" aria-label="Chizma: telefoningiz Telegram bilan to‘g‘ridan-to‘g‘ri bog‘lanadi.">
             <span class="node">Telefoningiz</span>
-            <span class="wire"></span>
+            <span class="wire"><span class="spark"></span></span>
             <span class="node">Telegram</span>
           </div>
           <figcaption><span class="fig-no">6-rasm</span>Xabarlaringiz uchun Birgapp serveri yo‘q.</figcaption>
@@ -236,7 +263,7 @@
   <section class="section" id="money" aria-labelledby="money-h">
     <div class="wrap">
       <header class="section-head grid">
-        <p class="section-no" aria-hidden="true">03</p>
+        <p class="section-no" aria-hidden="true">04</p>
         <h2 id="money-h">Birgapp qanday daromad oladi</h2>
       </header>
       <div class="money-body grid">
@@ -249,13 +276,17 @@
   <section class="section" id="questions" aria-labelledby="questions-h">
     <div class="wrap">
       <header class="section-head grid">
-        <p class="section-no" aria-hidden="true">04</p>
+        <p class="section-no" aria-hidden="true">05</p>
         <h2 id="questions-h">Oddiy savollar</h2>
       </header>
       <div class="qa">
         <div>
           <h3>Bu rasmiy ilovami?</h3>
           <p>Yo‘q. Birgapp — Telegram API’dan foydalanadigan va Telegram ekotizimining bir qismi bo‘lgan norasmiy ilova. Uni Telegram yaratmagan, u Telegram bilan bog‘liq emas va Telegram tomonidan ma’qullanmagan.</p>
+        </div>
+        <div>
+          <h3>Hozir qaysi messenjerlar ishlaydi?</h3>
+          <p>Telegram. Boshqa messenjerlar rejalashtirilgan; ulardan biri tayyor bo‘lganda, bu sahifada shu haqda yoziladi.</p>
         </div>
         <div>
           <h3>Xabar ustidan shikoyat qilish yoki kimnidir bloklash mumkinmi?</h3>
@@ -284,7 +315,7 @@
         <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" rx="27" fill="#fff"/><path d="M24 60A36 36 0 1 1 60 96H26A2 2 0 0 1 24 94z" fill="#28BFAA"/><path d="M51 53.88L65 41V80" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <span class="brand-name">Birgapp</span>
       </a>
-        <p class="tagline">Bir nechta Telegram akkaunti bir joyda.</p>
+        <p class="tagline">Barcha messenjerlar uchun bitta oyna. Telegram’dan boshlaymiz.</p>
       </div>
       <div class="c-col">
         <span class="label">Ishlab chiquvchi</span>
@@ -316,5 +347,35 @@
     </div>
   </div>
 </footer>
+<script>
+(() => {
+  const root = document.documentElement;
+  if (!root.classList.contains('motion')) return;
+  const seen = new IntersectionObserver((entries) => {
+    let n = 0;
+    for (const e of entries) {
+      if (!e.isIntersecting) continue;
+      e.target.style.setProperty('--rv-d', Math.min(n++, 4) * 90 + 'ms');
+      e.target.classList.add('in');
+      seen.unobserve(e.target);
+    }
+  }, { rootMargin: '0px 0px -8% 0px' });
+  for (const el of document.querySelectorAll(".section-head, .mission-body > *, .spread-a .item, .spread-a .fig, .margin-note, .history .item, .history .fig, .pair > *, .langs > *, .privacy-body .statement, .route, .facts li, .more, .money-body > *, .qa > div")) {
+    el.classList.add('rv');
+    seen.observe(el);
+  }
+  // At the end of the page, whatever has not come in yet comes in (a block in the last strip
+  // of the screen would otherwise wait for a scroll that cannot happen).
+  const end = () => {
+    if (innerHeight + scrollY < document.documentElement.scrollHeight - 4) return;
+    for (const el of document.querySelectorAll('.rv:not(.in)')) { el.classList.add('in'); seen.unobserve(el); }
+    removeEventListener('scroll', end);
+    removeEventListener('resize', end);
+  };
+  addEventListener('scroll', end, { passive: true });
+  addEventListener('resize', end);
+  end();
+})();
+</script>
 </body>
 </html>
