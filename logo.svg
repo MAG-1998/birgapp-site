@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512">
-  <!-- 1GAPP icon, option K2, chosen 2026-12-04: a round chat message with one sharp corner, teal #28BFAA, white 1. -->
-  <rect width="120" height="120" rx="27" fill="#fff"/>
-  <path d="M24 60A36 36 0 1 1 60 96H26A2 2 0 0 1 24 94z" fill="#28BFAA"/>
-  <path d="M51 53.88L65 41V80" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="512" height="512">
+  <!-- Birgapp logo, Teal tile v2 in the app's teal #28BFAA (owner's choice, 2026-12-16; design/logo-refresh/02-teal-tile-v2-app-teal): white bubble, the 1 a hole showing the teal. Corners rounded for the web. -->
+  <rect width="1024" height="1024" rx="230" fill="#28BFAA"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M163.76 505.24A355 355 0 1 1 518.76 860.24L176.19 860.24A12.43 12.43 0 0 1 163.76 847.82ZM356.44 385.28L488.02 262.58A21.74 21.74 0 0 1 502.85 256.74L567.22 256.74A13.67 13.67 0 0 1 580.88 270.41L580.88 695.16A62.12 62.12 0 0 1 518.76 757.29A62.12 62.12 0 0 1 456.63 695.16L456.63 461.74L441.18 476.15A62.12 62.12 0 0 1 353.38 473.09A62.12 62.12 0 0 1 356.44 385.28Z"/>
 </svg>
