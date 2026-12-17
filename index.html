@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Birgapp: one inbox for all your messengers</title>
-<meta name="description" content="Birgapp’s aim is one inbox for all your messengers. Today it works with Telegram: several accounts in one inbox. An unofficial app that uses the Telegram API. In testing: not in Google Play or the App Store yet.">
+<title>Birgapp: all your messengers in one place</title>
+<meta name="description" content="All your messengers in one place. Birgapp brings Telegram and WhatsApp into one inbox, with several accounts of each; more messengers are in progress. An unofficial app. In testing: not in Google Play or the App Store yet.">
 <meta name="theme-color" content="#F4EFE4">
 <meta name="color-scheme" content="only light">
 <script>if (matchMedia('(prefers-reduced-motion: no-preference)').matches && 'IntersectionObserver' in window) document.documentElement.classList.add('motion');</script>
@@ -15,8 +15,8 @@
 <link rel="alternate" hreflang="x-default" href="https://birgapp.uz/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Birgapp">
-<meta property="og:title" content="Birgapp: one inbox for all your messengers">
-<meta property="og:description" content="Birgapp’s aim is one inbox for all your messengers. Today it works with Telegram: several accounts in one inbox. An unofficial app that uses the Telegram API. In testing: not in Google Play or the App Store yet.">
+<meta property="og:title" content="Birgapp: all your messengers in one place">
+<meta property="og:description" content="All your messengers in one place. Birgapp brings Telegram and WhatsApp into one inbox, with several accounts of each; more messengers are in progress. An unofficial app. In testing: not in Google Play or the App Store yet.">
 <meta property="og:url" content="https://birgapp.uz/">
 <link rel="icon" href="/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/site.css">
@@ -56,10 +56,14 @@
   <section class="hero" aria-labelledby="hero-h">
     <div class="wrap grid">
       <div class="hero-text">
-        <p class="label">Starting with Telegram</p>
-        <h1 id="hero-h"><span>All your</span> <span>messengers,</span> <em>one inbox</em></h1>
-        <p class="lede">Birgapp’s aim is one place for every conversation, whichever app it comes from. Today it works with Telegram: several accounts in one inbox. Other messaging services are planned.</p>
-        <p class="notice"><strong>Birgapp is an unofficial app that uses the Telegram API and is part of the Telegram ecosystem.</strong> It is not made by Telegram and is not affiliated with or endorsed by Telegram.</p>
+        <p class="label">All in one</p>
+        <h1 id="hero-h"><span>All your</span> <span>messengers</span> <em>in one place</em></h1>
+        <p class="lede">Birgapp brings your chats from different messengers into one inbox, so every conversation is in one place, whichever app it comes from. Today it works with Telegram and WhatsApp, with several accounts of each.</p>
+        <div class="messengers">
+          <p class="label">Works with</p>
+          <ul class="mchips"><li class="mchip"><i style="--c: #2A9FE0" aria-hidden="true"></i>Telegram</li><li class="mchip"><i style="--c: #25D366" aria-hidden="true"></i>WhatsApp</li><li class="mchip mchip--more">More in progress</li></ul>
+        </div>
+        <p class="notice"><strong>Birgapp is an unofficial app.</strong> It is not made by, affiliated with or endorsed by Telegram, WhatsApp or Meta. With Telegram it uses the Telegram API and is part of the Telegram ecosystem.</p>
         <dl class="coming">
           <dt class="label">Status</dt>
           <dd><strong>In testing.</strong> Birgapp is not in Google Play or the App Store yet. It is coming to both.</dd>
@@ -90,15 +94,15 @@
         <h2 id="mission-h">The mission</h2>
       </header>
       <div class="mission-body grid">
-        <p class="statement">People’s conversations are spread over several apps and several accounts. Birgapp brings them into <em>one inbox</em>, with one private history kept on your phone.</p>
+        <p class="statement">People’s conversations are spread over several apps and several accounts. Birgapp brings them into <em>one place</em>, with one private history kept on your phone.</p>
         <ol class="track">
           <li class="track-now">
             <span class="label">Where we are</span>
-            <p>Telegram today: several accounts in one inbox.</p>
+            <p>Telegram and WhatsApp today, with several accounts of each in one inbox.</p>
           </li>
           <li class="track-next">
             <span class="label">What comes next</span>
-            <p>Other messaging services, one at a time, each only when it can be done properly.</p>
+            <p>More messengers, one at a time, each only when it can be done properly.</p>
           </li>
         </ol>
         <p class="name-note">The name is Uzbek: <em>bir</em>, one, and <em>gap</em>, talk.</p>
@@ -111,15 +115,15 @@
       <header class="section-head grid">
         <p class="section-no" aria-hidden="true">02</p>
         <h2 id="what-h">What you can do today</h2>
-        <p class="standfirst">Birgapp works with Telegram accounts. It adds accounts that already exist; it does not create new ones.</p>
+        <p class="standfirst">Birgapp works with Telegram and WhatsApp accounts. It adds accounts that already exist; it does not create new ones.</p>
       </header>
 
       <div class="spread-a grid">
         <div class="items">
           <div class="item">
             <span class="label">One</span>
-            <h3>Several accounts, one inbox</h3>
-            <p>Add several Telegram accounts and see their chats together in one inbox, or one account at a time. See which account each chat belongs to.</p>
+            <h3>Every messenger and account, one inbox</h3>
+            <p>Add your Telegram and WhatsApp accounts, several of each, and see all their chats together in one inbox, or one account at a time. See which messenger and account each chat belongs to.</p>
             <figure class="detail">
               <picture>
                 <source type="image/webp" srcset="/img/inbox-detail.webp 1x, /img/inbox-detail-2x.webp 2x, /img/inbox-detail-3x.webp 3x">
@@ -132,7 +136,7 @@
           <div class="item">
             <span class="label">Two</span>
             <h3>Reply from the right account</h3>
-            <p>Read and reply from all of your accounts in one place. Send messages, photos, videos, files, voice messages and your location.</p>
+            <p>Read and reply from all of your accounts in one place. Send messages, photos, videos, files and voice messages, and forward a message from one messenger to another.</p>
             <figure class="detail">
               <picture>
                 <source type="image/webp" srcset="/img/conversation-detail.webp 1x, /img/conversation-detail-2x.webp 2x, /img/conversation-detail-3x.webp 3x">
@@ -236,12 +240,12 @@
         <h2 id="privacy-h">Your privacy</h2>
       </header>
       <div class="privacy-body grid">
-        <p class="statement">We run no server for your messages. Your phone talks <em>directly</em> to Telegram.</p>
+        <p class="statement">We run no server for your messages. Your phone talks <em>directly</em> to Telegram and WhatsApp.</p>
         <figure class="route">
-          <div class="route-draw" role="img" aria-label="Diagram: your phone talks directly to Telegram.">
+          <div class="route-draw" role="img" aria-label="Diagram: your phone talks directly to Telegram and WhatsApp.">
             <span class="node">Your phone</span>
             <span class="wire"><span class="spark"></span></span>
-            <span class="node">Telegram</span>
+            <span class="nodes"><span class="node">Telegram</span><span class="node">WhatsApp</span></span>
           </div>
           <figcaption><span class="fig-no">Fig. 6</span>There is no Birgapp server for your messages.</figcaption>
         </figure>
@@ -249,7 +253,7 @@
           <ul class="facts">
             <li><h3>Your messages</h3><p>We do not collect your messages, contacts, phone number or login details.</p></li>
             <li><h3>Kept history</h3><p>The kept history stays on your phone, and its messages are stored encrypted.</p></li>
-            <li><h3>Never kept</h3><p>Some messages are never kept: secret chats, self-destructing, view-once and auto-delete messages, and chats or messages the sender protected from saving.</p></li>
+            <li><h3>Never kept</h3><p>Some messages are never kept: secret chats, disappearing, self-destructing and view-once messages, and chats or messages the sender protected from saving.</p></li>
             <li><h3>Ads and tracking</h3><p>We show no ads of our own, do not track you across apps and do not study how you use the app.</p></li>
             <li><h3>Crash reports</h3><p>Crash reports are sent only if you agree.</p></li>
             <li><h3>Deleting</h3><p>You can delete the kept history for one chat, for one account, or all of it.</p></li>
@@ -282,19 +286,19 @@
       <div class="qa">
         <div>
           <h3>Is it official?</h3>
-          <p>No. Birgapp is an unofficial app that uses the Telegram API and is part of the Telegram ecosystem. It is not made by Telegram and is not affiliated with or endorsed by Telegram.</p>
+          <p>No. Birgapp is an unofficial app. It is not made by, affiliated with or endorsed by Telegram, WhatsApp or Meta. With Telegram it uses the Telegram API and is part of the Telegram ecosystem. WhatsApp does not support unofficial apps and may limit an account that uses one; the terms of use explain this.</p>
         </div>
         <div>
           <h3>Which messengers work today?</h3>
-          <p>Telegram. Other messaging services are planned, and this page will say so when one is ready.</p>
+          <p>Telegram and WhatsApp, with several accounts of each. More messengers are in progress, and this page will name each one when it is ready.</p>
         </div>
         <div>
           <h3>Can I report a message or block someone?</h3>
-          <p>Yes. You can report messages and chats to Telegram’s moderators from inside the app, and block and unblock people.</p>
+          <p>Yes. You can report messages and chats to the messaging service from inside the app, and block and unblock people.</p>
         </div>
         <div>
           <h3>What happens with sensitive media?</h3>
-          <p>Sensitive media follows your Telegram account’s own setting and stays covered until you tap it.</p>
+          <p>On Telegram, sensitive media follows your account’s own setting and stays covered until you tap it.</p>
         </div>
         <div>
           <h3>When can I get it?</h3>
@@ -315,7 +319,7 @@
         <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" rx="27" fill="#fff"/><path d="M24 60A36 36 0 1 1 60 96H26A2 2 0 0 1 24 94z" fill="#28BFAA"/><path d="M51 53.88L65 41V80" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <span class="brand-name">Birgapp</span>
       </a>
-        <p class="tagline">One inbox for all your messengers, starting with Telegram.</p>
+        <p class="tagline">All your messengers in one place. Now with Telegram and WhatsApp.</p>
       </div>
       <div class="c-col">
         <span class="label">Made by</span>
@@ -342,7 +346,7 @@
       </nav>
     </div>
     <div class="small-print grid">
-      <p>Birgapp is an unofficial app that uses the Telegram API and is part of the Telegram ecosystem. It is not made by Telegram and is not affiliated with or endorsed by Telegram.</p>
+      <p>Birgapp is an unofficial app. It is not made by, affiliated with or endorsed by Telegram, WhatsApp or Meta. With Telegram it uses the Telegram API and is part of the Telegram ecosystem.</p>
       <p>The pictures on this page show the app’s design. The people, names and messages in them are made up.</p>
     </div>
   </div>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Birgapp: все мессенджеры в одном окне</title>
-<meta name="description" content="Цель Birgapp — одно окно для всех ваших мессенджеров. Сейчас приложение работает с Telegram: несколько аккаунтов в одном окне. Неофициальное приложение, которое использует Telegram API. Тестируется: в Google Play и App Store его пока нет.">
+<title>Birgapp: все мессенджеры в одном месте</title>
+<meta name="description" content="Все ваши мессенджеры в одном месте. Birgapp собирает Telegram и WhatsApp в одном окне, по несколько аккаунтов каждого; другие мессенджеры в работе. Неофициальное приложение. Тестируется: в Google Play и App Store его пока нет.">
 <meta name="theme-color" content="#F4EFE4">
 <meta name="color-scheme" content="only light">
 <script>if (matchMedia('(prefers-reduced-motion: no-preference)').matches && 'IntersectionObserver' in window) document.documentElement.classList.add('motion');</script>
@@ -15,8 +15,8 @@
 <link rel="alternate" hreflang="x-default" href="https://birgapp.uz/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Birgapp">
-<meta property="og:title" content="Birgapp: все мессенджеры в одном окне">
-<meta property="og:description" content="Цель Birgapp — одно окно для всех ваших мессенджеров. Сейчас приложение работает с Telegram: несколько аккаунтов в одном окне. Неофициальное приложение, которое использует Telegram API. Тестируется: в Google Play и App Store его пока нет.">
+<meta property="og:title" content="Birgapp: все мессенджеры в одном месте">
+<meta property="og:description" content="Все ваши мессенджеры в одном месте. Birgapp собирает Telegram и WhatsApp в одном окне, по несколько аккаунтов каждого; другие мессенджеры в работе. Неофициальное приложение. Тестируется: в Google Play и App Store его пока нет.">
 <meta property="og:url" content="https://birgapp.uz/ru/">
 <link rel="icon" href="/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/site.css">
@@ -56,10 +56,14 @@
   <section class="hero" aria-labelledby="hero-h">
     <div class="wrap grid">
       <div class="hero-text">
-        <p class="label">Начинаем с Telegram</p>
-        <h1 id="hero-h"><span>Все ваши</span> <span>мессенджеры</span> <em>в одном окне</em></h1>
-        <p class="lede">Цель Birgapp — одно место для всех ваших переписок, из какого бы приложения они ни приходили. Сейчас Birgapp работает с Telegram: несколько аккаунтов в одном окне. Другие мессенджеры — в планах.</p>
-        <p class="notice"><strong>Birgapp — неофициальное приложение, которое использует Telegram API и является частью экосистемы Telegram.</strong> Его разработала не компания Telegram, оно не связано с Telegram и не одобрено Telegram.</p>
+        <p class="label">Всё в одном</p>
+        <h1 id="hero-h"><span>Все ваши</span> <span>мессенджеры</span> <em>в одном месте</em></h1>
+        <p class="lede">Birgapp собирает чаты из разных мессенджеров в одном окне, и все ваши переписки оказываются в одном месте, из какого бы приложения они ни приходили. Сейчас Birgapp работает с Telegram и WhatsApp, по несколько аккаунтов каждого.</p>
+        <div class="messengers">
+          <p class="label">Работает с</p>
+          <ul class="mchips"><li class="mchip"><i style="--c: #2A9FE0" aria-hidden="true"></i>Telegram</li><li class="mchip"><i style="--c: #25D366" aria-hidden="true"></i>WhatsApp</li><li class="mchip mchip--more">Другие в работе</li></ul>
+        </div>
+        <p class="notice"><strong>Birgapp — неофициальное приложение.</strong> Оно не создано компаниями Telegram, WhatsApp или Meta, не связано с ними и не одобрено ими. С Telegram приложение использует Telegram API и является частью экосистемы Telegram.</p>
         <dl class="coming">
           <dt class="label">Статус</dt>
           <dd><strong>Тестируется.</strong> Birgapp пока нет в Google Play и App Store. Приложение появится в обоих магазинах.</dd>
@@ -90,11 +94,11 @@
         <h2 id="mission-h">Наша цель</h2>
       </header>
       <div class="mission-body grid">
-        <p class="statement">Переписки людей разбросаны по разным приложениям и аккаунтам. Birgapp собирает их <em>в одном окне</em>, с одной личной историей, которая хранится на вашем телефоне.</p>
+        <p class="statement">Переписки людей разбросаны по разным приложениям и аккаунтам. Birgapp собирает их <em>в одном месте</em>, с одной личной историей, которая хранится на вашем телефоне.</p>
         <ol class="track">
           <li class="track-now">
             <span class="label">Где мы сейчас</span>
-            <p>Сейчас — Telegram: несколько аккаунтов в одном окне.</p>
+            <p>Сейчас — Telegram и WhatsApp, по несколько аккаунтов каждого в одном окне.</p>
           </li>
           <li class="track-next">
             <span class="label">Что дальше</span>
@@ -111,15 +115,15 @@
       <header class="section-head grid">
         <p class="section-no" aria-hidden="true">02</p>
         <h2 id="what-h">Что можно делать уже сейчас</h2>
-        <p class="standfirst">Birgapp работает с аккаунтами Telegram. Приложение добавляет уже существующие аккаунты и не создаёт новые.</p>
+        <p class="standfirst">Birgapp работает с аккаунтами Telegram и WhatsApp. Приложение добавляет уже существующие аккаунты и не создаёт новые.</p>
       </header>
 
       <div class="spread-a grid">
         <div class="items">
           <div class="item">
             <span class="label">Первое</span>
-            <h3>Несколько аккаунтов, одно окно</h3>
-            <p>Добавить несколько аккаунтов Telegram и видеть их чаты вместе в одном окне или по одному аккаунту. Видеть, к какому аккаунту относится каждый чат.</p>
+            <h3>Все мессенджеры и аккаунты, одно окно</h3>
+            <p>Добавить аккаунты Telegram и WhatsApp, по несколько каждого, и видеть все их чаты вместе в одном окне или по одному аккаунту. Видеть, к какому мессенджеру и аккаунту относится каждый чат.</p>
             <figure class="detail">
               <picture>
                 <source type="image/webp" srcset="/img/inbox-detail.webp 1x, /img/inbox-detail-2x.webp 2x, /img/inbox-detail-3x.webp 3x">
@@ -132,7 +136,7 @@
           <div class="item">
             <span class="label">Второе</span>
             <h3>Ответ с нужного аккаунта</h3>
-            <p>Читать сообщения и отвечать со всех аккаунтов в одном месте. Отправлять сообщения, фото, видео, файлы, голосовые сообщения и свою геопозицию.</p>
+            <p>Читать сообщения и отвечать со всех аккаунтов в одном месте. Отправлять сообщения, фото, видео, файлы и голосовые сообщения и пересылать сообщение из одного мессенджера в другой.</p>
             <figure class="detail">
               <picture>
                 <source type="image/webp" srcset="/img/conversation-detail.webp 1x, /img/conversation-detail-2x.webp 2x, /img/conversation-detail-3x.webp 3x">
@@ -236,12 +240,12 @@
         <h2 id="privacy-h">Ваша конфиденциальность</h2>
       </header>
       <div class="privacy-body grid">
-        <p class="statement">У нас нет серверов для ваших сообщений. Ваш телефон связывается с Telegram <em>напрямую</em>.</p>
+        <p class="statement">У нас нет серверов для ваших сообщений. Ваш телефон связывается с Telegram и WhatsApp <em>напрямую</em>.</p>
         <figure class="route">
-          <div class="route-draw" role="img" aria-label="Схема: ваш телефон связывается с Telegram напрямую.">
+          <div class="route-draw" role="img" aria-label="Схема: ваш телефон связывается с Telegram и WhatsApp напрямую.">
             <span class="node">Ваш телефон</span>
             <span class="wire"><span class="spark"></span></span>
-            <span class="node">Telegram</span>
+            <span class="nodes"><span class="node">Telegram</span><span class="node">WhatsApp</span></span>
           </div>
           <figcaption><span class="fig-no">Рис. 6</span>Сервера Birgapp для ваших сообщений нет.</figcaption>
         </figure>
@@ -249,7 +253,7 @@
           <ul class="facts">
             <li><h3>Ваши сообщения</h3><p>Мы не собираем ваши сообщения, контакты, номер телефона и данные для входа.</p></li>
             <li><h3>Сохранённая история</h3><p>Сохранённая история остаётся на вашем телефоне, а её сообщения хранятся в зашифрованном виде.</p></li>
-            <li><h3>Не сохраняется никогда</h3><p>Некоторые сообщения не сохраняются никогда: секретные чаты, самоуничтожающиеся и одноразовые сообщения, сообщения с автоудалением, а также чаты и сообщения, сохранение которых запретил отправитель.</p></li>
+            <li><h3>Не сохраняется никогда</h3><p>Некоторые сообщения не сохраняются никогда: секретные чаты, исчезающие, самоуничтожающиеся и одноразовые сообщения, а также чаты и сообщения, сохранение которых запретил отправитель.</p></li>
             <li><h3>Реклама и отслеживание</h3><p>Мы не показываем собственной рекламы, не отслеживаем вас в других приложениях и не изучаем, как вы пользуетесь приложением.</p></li>
             <li><h3>Отчёты о сбоях</h3><p>Отчёты о сбоях отправляются только с вашего согласия.</p></li>
             <li><h3>Удаление</h3><p>Сохранённую историю можно удалить для одного чата, для одного аккаунта или полностью.</p></li>
@@ -282,19 +286,19 @@
       <div class="qa">
         <div>
           <h3>Это официальное приложение?</h3>
-          <p>Нет. Birgapp — неофициальное приложение, которое использует Telegram API и является частью экосистемы Telegram. Его разработала не компания Telegram, оно не связано с Telegram и не одобрено Telegram.</p>
+          <p>Нет. Birgapp — неофициальное приложение. Оно не создано компаниями Telegram, WhatsApp или Meta, не связано с ними и не одобрено ими. С Telegram приложение использует Telegram API и является частью экосистемы Telegram. WhatsApp не поддерживает неофициальные приложения и может ограничить аккаунт, который ими пользуется; это объяснено в условиях использования.</p>
         </div>
         <div>
           <h3>Какие мессенджеры работают уже сейчас?</h3>
-          <p>Telegram. Другие мессенджеры — в планах; когда один из них будет готов, об этом будет написано на этой странице.</p>
+          <p>Telegram и WhatsApp, по несколько аккаунтов каждого. Другие мессенджеры в работе; когда один из них будет готов, эта страница его назовёт.</p>
         </div>
         <div>
           <h3>Можно ли пожаловаться на сообщение или заблокировать человека?</h3>
-          <p>Да. Можно пожаловаться на сообщения и чаты модераторам Telegram прямо из приложения, а также блокировать и разблокировать пользователей.</p>
+          <p>Да. Можно пожаловаться на сообщения и чаты мессенджеру прямо из приложения, а также блокировать и разблокировать пользователей.</p>
         </div>
         <div>
           <h3>Что происходит с деликатными медиафайлами?</h3>
-          <p>Деликатные медиафайлы скрываются в соответствии с настройкой вашего аккаунта Telegram и остаются закрытыми, пока вы на них не нажмёте.</p>
+          <p>В Telegram деликатные медиафайлы скрываются в соответствии с настройкой вашего аккаунта и остаются закрытыми, пока вы на них не нажмёте.</p>
         </div>
         <div>
           <h3>Когда приложение можно будет установить?</h3>
@@ -315,7 +319,7 @@
         <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect width="120" height="120" rx="27" fill="#fff"/><path d="M24 60A36 36 0 1 1 60 96H26A2 2 0 0 1 24 94z" fill="#28BFAA"/><path d="M51 53.88L65 41V80" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <span class="brand-name">Birgapp</span>
       </a>
-        <p class="tagline">Одно окно для всех мессенджеров. Начинаем с Telegram.</p>
+        <p class="tagline">Все мессенджеры в одном месте. Сейчас — Telegram и WhatsApp.</p>
       </div>
       <div class="c-col">
         <span class="label">Разработчик</span>
@@ -342,7 +346,7 @@
       </nav>
     </div>
     <div class="small-print grid">
-      <p>Birgapp — неофициальное приложение, которое использует Telegram API и является частью экосистемы Telegram. Его разработала не компания Telegram, оно не связано с Telegram и не одобрено Telegram.</p>
+      <p>Birgapp — неофициальное приложение. Оно не создано компаниями Telegram, WhatsApp или Meta, не связано с ними и не одобрено ими. С Telegram приложение использует Telegram API и является частью экосистемы Telegram.</p>
       <p>На картинках этой страницы показан дизайн приложения. Люди, имена и сообщения на них вымышлены.</p>
     </div>
   </div>
