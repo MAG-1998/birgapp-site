@@ -22,6 +22,27 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://birgapp.uz/"/>
   </url>
   <url>
+    <loc>https://birgapp.uz/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://birgapp.uz/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://birgapp.uz/ru/support/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://birgapp.uz/uz/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://birgapp.uz/support/"/>
+  </url>
+  <url>
+    <loc>https://birgapp.uz/ru/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://birgapp.uz/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://birgapp.uz/ru/support/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://birgapp.uz/uz/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://birgapp.uz/support/"/>
+  </url>
+  <url>
+    <loc>https://birgapp.uz/uz/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://birgapp.uz/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://birgapp.uz/ru/support/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://birgapp.uz/uz/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://birgapp.uz/support/"/>
+  </url>
+  <url>
     <loc>https://birgapp.uz/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://birgapp.uz/privacy/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://birgapp.uz/ru/privacy/"/>
