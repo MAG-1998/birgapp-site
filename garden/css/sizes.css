@@ -1,0 +1,86 @@
+/* Other shapes of screen: upright, short, sideways. Loaded last. */
+@media (max-aspect-ratio: 9/10) {
+  .places { display: none; }
+  h1 { font-size: clamp(2.9rem, min(17.8vw, 10.6vh), 8.4rem); }
+  h2 { font-size: clamp(1.7rem, min(8.3vw, 4.3vh), 4rem); }
+  :lang(ru) h1 { font-size: clamp(2.5rem, min(15.2vw, 10vh), 7.4rem); }        /* "мессенджеры" and "в одном месте" are long */
+  :lang(uz) h1 { font-size: clamp(2.6rem, min(16.4vw, 10.2vh), 8rem); }
+  .say { font-size: clamp(1.9rem, min(11.2vw, 5.4vh), 6rem); }
+  .hero { padding-top: clamp(84px, 11.5vh, 130px); }
+  .hero .lede { font-size: 1.04rem; line-height: 1.42; margin-top: 16px; }
+  .base { grid-template-columns: 1fr; gap: 10px; font-size: .88rem; }
+  .base p { padding-top: 9px; border-top-width: 1.5px; }
+  .still::after { background: linear-gradient(rgb(6 12 34 / .55), rgb(6 12 34 / .1) 50%); }
+  .talks { align-items: start; padding-top: 16vh; }
+  /* The sentence appears in its place above the bubble, stands there while the camera waits, and never crosses the bubble. */
+  .live .talks { min-height: 88vh; min-height: 88svh; padding-block: 0; }
+  .live .talks .say { position: sticky; top: 13vh; top: 13svh; animation: none; opacity: 0; transition: opacity .45s; }
+  .live .talks .say.on { opacity: 1; transition-duration: .7s; }
+  .gloss::before { inset: -1.3em -50vw -3em; background: linear-gradient(transparent, rgb(6 12 34 / .9) 34%); }
+  .gloss { grid-template-columns: 1fr 1fr; row-gap: .55em; font-size: clamp(1.15rem, 5.8vw, 2rem); }
+  .gloss span { white-space: nowrap; }
+  .gloss .under { white-space: normal; }
+  .under { grid-area: 2 / 1 / 3 / 3; font-size: 1rem; }
+  .hero .still::after { background: linear-gradient(rgb(6 12 34 / .8), rgb(6 12 34 / .55) 40%, transparent 56%); }
+  .hero .lede { max-width: 17em; }
+  .live .hero { background: linear-gradient(transparent 16%, rgb(6 12 34 / .34) 32% 47%, transparent 60%); }
+  .live .what .pin { justify-content: flex-end; padding-bottom: max(30px, env(safe-area-inset-bottom)); }
+  .live .panel { width: 100%; max-width: 34em; align-self: end; }
+  .panel p { font-size: 1.02rem; margin-top: .7em; line-height: 1.45; }
+  .count { margin-top: 20px; }
+  .flat { margin-inline: auto; }
+  html:not(.live) .panel:first-child { min-height: 86vh; padding-top: 52vh; display: flex; flex-direction: column; justify-content: flex-end; }
+  .what .still::after { background: linear-gradient(transparent 38%, rgb(6 12 34 / .96) 76%); }
+  .privacy .still::after { background: rgb(6 12 34 / .84); }
+  html:not(.live) .panel:not(:first-child) { display: block; }
+  .privacy { padding-top: 20vh; }
+  .privacy .col { max-width: 37rem; }
+  .plain { grid-template-columns: 1fr; padding: 9vh var(--edge); }
+  .live .whole { height: 108vh; height: 108svh; }
+  .live .panels, .live .count { animation-range: exit 0% exit 13%; }
+  .foot { grid-template-columns: 1fr; }
+}
+@media (max-aspect-ratio: 9/10) and (min-width: 600px) { .hero .lede { max-width: 30em; } .base { font-size: .95rem; } }
+.live #what, .live #privacy { scroll-margin-top: -76px; }
+@media (max-width: 360px) { .langs a { padding: 0 4px; } .foot .langs { margin-inline: -4px; } h1 { font-size: 2.7rem; } }
+@media (max-height: 620px) and (min-aspect-ratio: 9001/10000) { .hero { padding-top: 84px; } .base { font-size: .85rem; } }
+
+/* Short screens: small phones held upright, and any phone held sideways. */
+@media (max-aspect-ratio: 9/10) and (max-height: 700px) {
+  h1 { font-size: 2.45rem; }
+  .hero .lede { font-size: .95rem; line-height: 1.35; margin-top: 12px; }
+  .base p { font-size: .78rem; line-height: 1.35; }
+  .live .panel h2 { font-size: 1.36rem; }
+  .live .panel p { font-size: .92rem; line-height: 1.36; margin-top: .45em; }
+  .live .count { margin-top: 12px; }
+  .live .what .pin { padding-bottom: 16px; }
+  /* There is no room between the words here: the bubble goes under in the night where the lower words begin. */
+  .hero .lede { max-width: none; }
+  .base { position: relative; }
+  .base::before { content: ""; position: absolute; inset: -34px -50vw -60px; z-index: -1; background: linear-gradient(transparent, rgb(6 12 34 / .84) 62px); }
+}
+@media (min-aspect-ratio: 9/10) and (max-height: 480px) {
+  h1 { font-size: 2.1rem; }
+  .hero .lede { font-size: .92rem; line-height: 1.4; margin-top: 8px; max-width: 26em; }
+  .base p { font-size: .75rem; line-height: 1.35; }
+  .live .panel h2 { font-size: 1.5rem; }
+  .live .panel p { font-size: .92rem; }
+}
+/* Russian and Uzbek say the same in more letters. */
+@media (max-aspect-ratio: 9/10) and (max-height: 700px) {
+  .live:lang(ru) .panel h2, .live:lang(uz) .panel h2 { font-size: 1.22rem; }
+  .live:lang(ru) .panel p, .live:lang(uz) .panel p { font-size: .86rem; line-height: 1.34; }
+}
+@media (max-aspect-ratio: 9/10) and (max-height: 600px) {
+  :lang(ru) .hero, :lang(uz) .hero { padding-top: 70px; gap: 16px; }
+  :lang(ru) .base, :lang(uz) .base { gap: 7px; }
+  :lang(ru) .base p, :lang(uz) .base p { font-size: .73rem; padding-top: 6px; }
+  .live:lang(ru) .panel p, .live:lang(uz) .panel p { font-size: .8rem; line-height: 1.3; }
+  .live:lang(ru) .panel h2, .live:lang(uz) .panel h2 { font-size: 1.14rem; }
+  .live .count { margin-top: 9px; }
+  .gloss .under, .gloss.alone .under { font-size: .88rem; line-height: 1.32; }
+}
+@media (min-aspect-ratio: 9/10) and (max-height: 480px) {
+  :lang(ru) .hero, :lang(uz) .hero { padding-top: 66px; gap: 14px; }
+  .mast::before { inset: 0 0 -18px; }
+}

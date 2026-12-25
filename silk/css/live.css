@@ -1,0 +1,42 @@
+/* The moving version: "live" is set by the script once the first frame can be drawn; "will" before that, while it is on its way. */
+.will .chapter:not(.hero) .still { display: none; } .hero .still { transition: opacity .5s; } .will:not(.wait) .hero .still { opacity: 0; }
+.live .still { display: none; } .live .hero .still { display: block; opacity: 0; transition: opacity .7s; z-index: -1; } .live .hero { background: none; } /* the picture fades out behind the headline, not in front of it */
+.live #silk { display: block; position: fixed; inset: 0 0 auto; width: 100%; height: 100vh; height: 100lvh; z-index: 1; pointer-events: none; opacity: 0; transition: opacity .5s; }
+.live .pin { position: sticky; top: 0; height: 100svh; min-height: 0; z-index: 0; }
+.live .pin.over { z-index: 2; }
+.live .hero { height: 120svh; display: block; } .live .hero h1.undoing { transition: none; } /* it follows the scroll itself */ .live .weave { height: 82svh; } .live .inbox { height: 102svh; } .live .reply { height: 97svh; }
+.live .hero .pin.over { margin-top: -100svh; display: grid; align-content: end; padding-bottom: 4svh; }
+.live .history { height: 86svh; } .live .backup { height: 98svh; } .live .veil { height: 104svh; }
+.live :is(.weave, .inbox, .reply, .history, .backup, .veil) { display: block; padding-block: 0; }
+.live .weave .pin { padding: 0 var(--side); }
+.live :is(.inbox, .reply, .history, .backup) .pin { display: grid; align-content: center; top: 15svh; height: 70svh; } /* lower than the window: the words stay longer */ .live .words { max-width: min(46vw, 44rem); } .live :is(.history, .backup) .words p { max-width: min(40vw, 30em); }
+.live .inbox, .live .reply { padding-left: 15vw; } .live .inbox .words { max-width: 32vw; } .live .reply .words { max-width: 36vw; } .live .reply p { max-width: 32vw; }
+.live .veil .pin { padding-block: 0; } .live .closing .words { z-index: 2; position: relative; }
+
+/* the menu's jumps land where the words of the chapter already stand and the picture is complete */
+.live :is(.inbox, .veil) { scroll-margin-top: calc(-5.2rem - 8svh); }
+
+/* the quiet page is sewn by the cord on the canvas: its words lie above it, and the drawn yarn is not needed */
+.live .sheet { position: relative; z-index: 2; } .live .facts > details::before, .live :is(.money, .questions)::before { display: none; }
+
+/* the threads of the ending go dark behind its words, so that these can be read at any moment */
+.live .closing .words::before { content: ""; position: absolute; z-index: -1; inset: -3.5rem -4rem -3.5rem calc(var(--side) * -1); background: var(--ink); opacity: .88; -webkit-mask: linear-gradient(90deg, #000 78%, transparent), linear-gradient(transparent, #000 3.2rem calc(100% - 3.2rem), transparent); -webkit-mask-composite: source-in; mask: linear-gradient(90deg, #000 78%, transparent) intersect, linear-gradient(transparent, #000 3.2rem calc(100% - 3.2rem), transparent); }
+
+/* texts are woven in, thread by thread */
+@property --w { syntax: "<length>"; inherits: false; initial-value: 0px; }
+.live .reveal, .live h1.undoing { --w: 0px; -webkit-mask: repeating-linear-gradient(90deg, #000 0 var(--w), transparent var(--w) 7px); mask: repeating-linear-gradient(90deg, #000 0 var(--w), transparent var(--w) 7px); transition: --w .45s ease-in; }
+.live .reveal.in { --w: 7px; transition: --w .9s cubic-bezier(.3, 0, .2, 1); }
+.live .reveal.done { -webkit-mask: none; mask: none; }
+
+/* the sewn-on label drops onto the cloth: moved by the compositor alone, no slow first frame */
+.live .woven-label.reveal { -webkit-mask: none; mask: none; opacity: 0; transform: translateY(7svh) rotate(-7deg) scale(1.06); transition: opacity .3s, transform .3s ease-in; will-change: transform; }
+.live .woven-label.reveal.in { opacity: 1; transform: none; transition: opacity .25s, transform .75s cubic-bezier(.2, 1.35, .4, 1); }
+
+@media (max-aspect-ratio: 1/1), (max-width: 760px) {
+  .live :is(.inbox, .reply, .history, .backup) { padding-inline: 0; } .live :is(.inbox, .reply, .history, .backup) .pin { align-content: start; padding: 9svh 12vw 130px; top: 0; height: auto; } /* the seam of the next ground never cuts the words */
+  .live .words, .live :is(.inbox, .reply) .words, .live .reply p, .live :is(.history, .backup) .words p { max-width: 40rem; } .live :is(.history, .backup) .pin { padding-inline: var(--side); }
+  .live .veil .pin { justify-content: flex-start; padding-top: 11svh; }
+}
+@media (max-height: 520px) and (min-aspect-ratio: 1/1) { .live :is(.inbox, .reply, .history, .backup) { height: 165svh; } .live :is(.inbox, .reply, .history, .backup) .pin { top: 0; height: 86svh; } .live .reply .words, .live .reply p { max-width: 38vw; }
+  .live .closing .words::before { inset: 0 -9rem 0 0; } .live .closing .words::before, .live footer::before { -webkit-mask: linear-gradient(90deg, #000 60%, transparent); mask: linear-gradient(90deg, #000 60%, transparent); } .live footer::before { content: ""; position: absolute; z-index: -1; inset: 0 -9rem 0 0; background: var(--ink); opacity: .88; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

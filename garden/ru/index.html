@@ -1,0 +1,181 @@
+<!doctype html>
+<!-- Made by source/build.mjs. Change source/page.mjs or source/texts.mjs, not this file. -->
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+  try {
+    sessionStorage.setItem('home', 'garden');
+    if (sessionStorage.getItem('chosen')) { sessionStorage.removeItem('chosen'); history.replaceState(null, '', '/ru/' + location.search + location.hash); }
+  } catch (e) {}
+</script>
+<title>Birgapp: все мессенджеры в одном месте</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Birgapp">
+<meta property="og:title" content="Birgapp: все мессенджеры в одном месте">
+<meta property="og:description" content="Все ваши мессенджеры в одном месте. Birgapp собирает Telegram и WhatsApp в одном окне, по несколько аккаунтов каждого; другие мессенджеры в работе. Неофициальное приложение. Тестируется: в Google Play и App Store его пока нет.">
+<meta property="og:url" content="https://birgapp.uz/ru/">
+<meta property="og:image" content="https://birgapp.uz/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Все ваши мессенджеры в одном месте. Birgapp собирает Telegram и WhatsApp в одном окне, по несколько аккаунтов каждого; другие мессенджеры в работе. Неофициальное приложение. Тестируется: в Google Play и App Store его пока нет.">
+<link rel="canonical" href="https://birgapp.uz/ru/">
+<link rel="alternate" hreflang="en" href="https://birgapp.uz/">
+<link rel="alternate" hreflang="ru" href="https://birgapp.uz/ru/">
+<link rel="alternate" hreflang="uz" href="https://birgapp.uz/uz/">
+<link rel="alternate" hreflang="x-default" href="https://birgapp.uz/">
+<meta name="theme-color" content="#060c22">
+<link rel="icon" href="/garden/img/logo.svg" type="image/svg+xml">
+<script>
+  // The live garden needs WebGL2 and consent to motion; without them the page below stays a still, complete page.
+  (function (d) {
+    var calm = matchMedia('(prefers-reduced-motion: reduce)').matches, kept, gl;
+    try { kept = sessionStorage.getItem('garden'); } catch (e) {}
+    try { gl = document.createElement('canvas').getContext('webgl2', { failIfMajorPerformanceCaveat: true }); } catch (e) {}
+    if (gl) { var x = gl.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); }
+    if (calm || kept === 'still' || !gl || !('noModule' in HTMLScriptElement.prototype)) return;
+    d.classList.add('live');
+    window.giveUp = function () { if (!d.dataset.tier) d.classList.remove('live'); };     // the script did not come: the still page
+    setTimeout(giveUp, 8000);
+  })(document.documentElement);
+</script>
+<link rel="preload" as="image" type="image/avif" href="/garden/img/hero-desk.avif" media="(min-aspect-ratio: 9001/10000)" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" href="/garden/img/hero-phone.avif" media="(max-aspect-ratio: 9/10)" fetchpriority="high">
+<link rel="stylesheet" href="/garden/css/type.css">
+<link rel="stylesheet" href="/garden/css/garden.css">
+<link rel="stylesheet" href="/garden/css/live.css">
+<link rel="stylesheet" href="/garden/css/sizes.css">
+<link rel="modulepreload" href="/garden/js/stage.js">
+<link rel="modulepreload" href="/garden/js/film.js">
+<link rel="modulepreload" href="/garden/js/score.js">
+<link rel="modulepreload" href="/garden/js/walk.js">
+<link rel="modulepreload" href="/garden/js/care.js">
+<link rel="modulepreload" href="/garden/js/open.js">
+<link rel="modulepreload" href="/garden/js/gl.js">
+<link rel="modulepreload" href="/garden/js/shaders.js">
+<link rel="modulepreload" href="/garden/js/rise.js">
+<script type="module" src="/garden/js/main.js" onerror="window.giveUp && giveUp()"></script>
+</head>
+<body>
+<a class="skip" href="#content">Перейти к содержанию</a>
+<canvas id="garden" aria-hidden="true"></canvas>
+
+<header class="mast">
+  <a class="brand" href="#top" aria-label="Birgapp, главная страница"><img src="/garden/img/logo.svg" alt="" width="34" height="34"><span>Birgapp</span></a>
+  <nav class="places" aria-label="На этой странице"><a href="#what">Что можно делать</a><a href="#privacy">Конфиденциальность</a><a href="#questions">Вопросы</a></nav>
+  <nav class="langs" aria-label="Язык"><a href="/" lang="en" hreflang="en" title="English" aria-label="EN, English">EN</a><a href="/ru/" lang="ru" hreflang="ru" aria-current="page" title="Русский" aria-label="RU, Русский">RU</a><a href="/uz/" lang="uz" hreflang="uz" title="O‘zbekcha" aria-label="UZ, O‘zbekcha">UZ</a></nav>
+</header>
+
+<main id="content">
+  <section id="top" class="hero">
+    <picture class="still"><source media="(max-aspect-ratio: 9/10)" type="image/avif" srcset="/garden/img/hero-phone.avif"><source type="image/avif" srcset="/garden/img/hero-desk.avif"><source media="(max-aspect-ratio: 9/10)" srcset="/garden/img/hero-phone.webp"><img src="/garden/img/hero-desk.webp" alt="" fetchpriority="high"></picture>
+    <div class="words">
+      <h1><span>Все ваши</span> <span>мессенджеры</span> <span>в одном месте</span></h1>
+      <p class="lede">Birgapp собирает чаты из разных мессенджеров в одном окне, и все ваши переписки оказываются в одном месте, из какого бы приложения они ни приходили.</p>
+    </div>
+    <div class="base">
+      <p><b>Тестируется.</b> Birgapp пока нет в Google Play и App Store. Приложение появится в обоих магазинах.</p>
+      <p><b>Работает с Telegram и WhatsApp,</b> по несколько аккаунтов каждого. Другие в работе.</p>
+      <p>Birgapp — неофициальное приложение. Оно не создано компаниями Telegram, WhatsApp или Meta, не связано с ними и не одобрено ими.</p>
+    </div>
+  </section>
+
+  <section id="talks" class="talks">
+    <picture class="still"><source media="(max-aspect-ratio: 9/10)" type="image/avif" srcset="/garden/img/talks-phone.avif"><source type="image/avif" srcset="/garden/img/talks-desk.avif"><source media="(max-aspect-ratio: 9/10)" srcset="/garden/img/talks-phone.webp"><img src="/garden/img/talks-desk.webp" alt="" loading="lazy"></picture>
+    <p class="say rise">Переписки людей разбросаны по разным приложениям и аккаунтам.</p>
+  </section>
+
+  <section id="one" class="one">
+    <picture class="still"><source media="(max-aspect-ratio: 9/10)" type="image/avif" srcset="/garden/img/one-phone.avif"><source type="image/avif" srcset="/garden/img/one-desk.avif"><source media="(max-aspect-ratio: 9/10)" srcset="/garden/img/one-phone.webp"><img src="/garden/img/one-desk.webp" alt="" loading="lazy"></picture>
+    <div class="pin">
+      <h2 class="sr">Birgapp собирает их в одном месте. Название узбекское: <i lang="uz">bir</i> значит «один», <i lang="uz">gap</i> — «разговор».</h2>
+      <p class="gloss" aria-hidden="true"><span class="bir"><b>bir</b> — один</span><span class="under">Birgapp собирает их в одном месте. Название узбекское.</span><span class="gap"><b>gap</b> — разговор</span></p>
+    </div>
+  </section>
+
+  <section id="what" class="what" aria-label="Что можно делать уже сейчас">
+    <picture class="still"><source media="(max-aspect-ratio: 9/10)" type="image/avif" srcset="/garden/img/what-phone-ru.avif"><source type="image/avif" srcset="/garden/img/what-desk-ru.avif"><source media="(max-aspect-ratio: 9/10)" srcset="/garden/img/what-phone-ru.webp"><img src="/garden/img/what-desk-ru.webp" alt="" loading="lazy"></picture>
+    <div class="pin">
+      <div class="panels">
+        <article class="panel on" data-screen="/garden/img/screens/ru/inbox">
+          <h2>Все мессенджеры и аккаунты, одно окно</h2>
+          <p>Можно добавить аккаунты Telegram и WhatsApp, по несколько каждого, и видеть все их чаты вместе в одном окне или по одному аккаунту. Видно, к какому мессенджеру и аккаунту относится каждый чат.</p>
+          <picture><source type="image/avif" srcset="/garden/img/screens/ru/inbox-540.avif 540w, /garden/img/screens/ru/inbox-900.avif 900w" sizes="(max-width: 400px) 74vw, 300px"><img class="flat" src="/garden/img/screens/ru/inbox-540.webp" srcset="/garden/img/screens/ru/inbox-540.webp 540w, /garden/img/screens/ru/inbox-900.webp 900w" sizes="(max-width: 400px) 74vw, 300px" width="900" height="1951" loading="lazy" alt="Общий список чатов в Birgapp: чаты трёх аккаунтов — «Основной», «Студия» и «Магазин». На картинке каждого чата — значок его аккаунта, рядом с именем — знак мессенджера."></picture>
+          <p class="sr seen">Общий список чатов в Birgapp: чаты трёх аккаунтов — «Основной», «Студия» и «Магазин». На картинке каждого чата — значок его аккаунта, рядом с именем — знак мессенджера.</p>
+        </article>
+        <article class="panel" data-screen="/garden/img/screens/ru/chat">
+          <h2>Ответ с нужного аккаунта</h2>
+          <p>Строка под именем показывает, к какому аккаунту относится чат. Можно отправлять сообщения, фото, видео, файлы и голосовые сообщения и пересылать сообщение из одного мессенджера в другой.</p>
+          <picture><source type="image/avif" srcset="/garden/img/screens/ru/chat-540.avif 540w, /garden/img/screens/ru/chat-900.avif 900w" sizes="(max-width: 400px) 74vw, 300px"><img class="flat" src="/garden/img/screens/ru/chat-540.webp" srcset="/garden/img/screens/ru/chat-540.webp 540w, /garden/img/screens/ru/chat-900.webp 900w" sizes="(max-width: 400px) 74vw, 300px" width="900" height="1951" loading="lazy" alt="Переписка с Дилнозой Юсуповой. Строка под именем: «через Студия · в сети»."></picture>
+          <p class="sr seen">Переписка с Дилнозой Юсуповой. Строка под именем: «через Студия · в сети».</p>
+        </article>
+        <article class="panel" data-screen="/garden/img/screens/ru/history">
+          <h2>Личная история переписки на вашем телефоне</h2>
+          <p>Для каждого аккаунта вы сами решаете, включена ли она, а срок хранения копий задаётся в настройках хранилища.</p>
+          <picture><source type="image/avif" srcset="/garden/img/screens/ru/history-540.avif 540w, /garden/img/screens/ru/history-900.avif 900w" sizes="(max-width: 400px) 74vw, 300px"><img class="flat" src="/garden/img/screens/ru/history-540.webp" srcset="/garden/img/screens/ru/history-540.webp 540w, /garden/img/screens/ru/history-900.webp 900w" sizes="(max-width: 400px) 74vw, 300px" width="900" height="1951" loading="lazy" alt="Настройки истории сообщений: три аккаунта, у каждого свой переключатель; два включены, один выключен. Ниже — строка «Память и хранение»."></picture>
+          <p class="sr seen">Настройки истории сообщений: три аккаунта, у каждого свой переключатель; два включены, один выключен. Ниже — строка «Память и хранение».</p>
+        </article>
+        <article class="panel" data-screen="/garden/img/screens/ru/key">
+          <h2>Зашифрованная резервная копия с ключом, который есть только у вас</h2>
+          <p>По желанию можно делать резервную копию этой истории. Копия шифруется на вашем телефоне ключом, который есть только у вас.</p>
+          <picture><source type="image/avif" srcset="/garden/img/screens/ru/key-540.avif 540w, /garden/img/screens/ru/key-900.avif 900w" sizes="(max-width: 400px) 74vw, 300px"><img class="flat" src="/garden/img/screens/ru/key-540.webp" srcset="/garden/img/screens/ru/key-540.webp 540w, /garden/img/screens/ru/key-900.webp 900w" sizes="(max-width: 400px) 74vw, 300px" width="900" height="1951" loading="lazy" alt="Экран ключа восстановления: ключ из букв и цифр группами по четыре, кнопка «Копировать» и отмеченная строка «Ключ восстановления сохранён»."></picture>
+          <p class="sr seen">Экран ключа восстановления: ключ из букв и цифр группами по четыре, кнопка «Копировать» и отмеченная строка «Ключ восстановления сохранён».</p>
+        </article>
+        <article class="panel" data-screen="/garden/img/screens/ru/lock">
+          <h2>Блокировка приложения</h2>
+          <p>Приложение можно защитить <span class="nb">код-паролем,</span> отпечатком пальца или распознаванием лица.</p>
+          <picture><source type="image/avif" srcset="/garden/img/screens/ru/lock-540.avif 540w, /garden/img/screens/ru/lock-900.avif 900w" sizes="(max-width: 400px) 74vw, 300px"><img class="flat" src="/garden/img/screens/ru/lock-540.webp" srcset="/garden/img/screens/ru/lock-540.webp 540w, /garden/img/screens/ru/lock-900.webp 900w" sizes="(max-width: 400px) 74vw, 300px" width="900" height="1951" loading="lazy" alt="Экран блокировки Birgapp: «Введите код-пароль», цифровая клавиатура и клавиша отпечатка пальца."></picture>
+          <p class="sr seen">Экран блокировки Birgapp: «Введите код-пароль», цифровая клавиатура и клавиша отпечатка пальца.</p>
+        </article>
+      </div>
+      <div class="count" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+  </section>
+
+  <section id="privacy" class="privacy">
+    <picture class="still"><source media="(max-aspect-ratio: 9/10)" type="image/avif" srcset="/garden/img/silk-phone.avif"><source type="image/avif" srcset="/garden/img/silk-desk.avif"><source media="(max-aspect-ratio: 9/10)" srcset="/garden/img/silk-phone.webp"><img src="/garden/img/silk-desk.webp" alt="" loading="lazy"></picture>
+    <div class="col">
+      <h2 class="say rise">Мы не можем прочитать ваши сообщения.</h2>
+      <p class="lede rise">Они передаются между вашим телефоном и Telegram и WhatsApp. Пока Birgapp открыт, ваш телефон связывается с ними напрямую. На Android — и когда он закрыт.</p>
+      <dl class="facts">
+        <div class="rise"><dt>Ваши сообщения</dt><dd>Мы не собираем контакты вашего телефона, ваши коды для входа и пароли и текст ваших сообщений.</dd></div>
+        <div class="rise"><dt>Уведомления WhatsApp на iPhone</dt><dd>Пока Birgapp закрыт, наш сервер поддерживает связь с WhatsApp и уведомляет вас, когда приходит сообщение. Для этого он хранит ваш номер WhatsApp и видит, кто написал и когда, но не видит, что написано. Новые сообщения ждут там, оставаясь зашифрованными, не дольше 7 дней. По умолчанию это включено, и это можно выключить для каждого аккаунта.</dd></div>
+        <div class="rise"><dt>Сохранённая история</dt><dd>Сохранённая история остаётся на вашем телефоне, а её сообщения хранятся в зашифрованном виде.</dd></div>
+        <div class="rise"><dt>Не сохраняется никогда</dt><dd>Некоторые сообщения не сохраняются никогда: секретные чаты, исчезающие, самоуничтожающиеся и одноразовые сообщения, а также чаты и сообщения, сохранение которых запретил отправитель.</dd></div>
+        <div class="rise"><dt>Реклама и отслеживание</dt><dd>Мы не показываем собственной рекламы, не отслеживаем вас в других приложениях и не изучаем, как вы пользуетесь приложением. Отчёты о сбоях отправляются только с вашего согласия.</dd></div>
+        <div class="rise"><dt>Удаление</dt><dd>Сохранённую историю можно удалить для одного чата, для одного аккаунта или полностью.</dd></div>
+      </dl>
+      <p class="rise"><a class="more" href="/ru/privacy/">Читать политику конфиденциальности</a></p>
+    </div>
+  </section>
+
+  <section id="money" class="plain">
+    <div class="money rise">
+      <h2>Приложение Birgapp бесплатное и не показывает собственной рекламы.</h2>
+      <p>Telegram показывает спонсорские сообщения в некоторых публичных каналах, в ботах и в поиске и требует, чтобы приложения их показывали. Birgapp на них не зарабатывает, и источников дохода у приложения нет.</p>
+    </div>
+    <div id="questions" class="asks">
+      <h2>Простые вопросы</h2>
+      <details><summary>Это официальное приложение?</summary><p>Нет. Birgapp — неофициальное приложение. Оно не создано компаниями Telegram, WhatsApp или Meta, не связано с ними и не одобрено ими. С Telegram приложение использует Telegram API и является частью экосистемы Telegram. WhatsApp не поддерживает неофициальные приложения и может ограничить аккаунт, который ими пользуется; это объяснено в условиях использования.</p></details>
+      <details><summary>Какие мессенджеры работают уже сейчас?</summary><p>Telegram и WhatsApp, по несколько аккаунтов каждого. Другие мессенджеры в работе; когда один из них будет готов, эта страница его назовёт.</p></details>
+      <details><summary>Можно ли пожаловаться на сообщение или заблокировать человека?</summary><p>Да. Можно пожаловаться на сообщения и чаты мессенджеру прямо из приложения, а также блокировать и разблокировать пользователей.</p></details>
+      <details><summary>Что происходит с деликатными медиафайлами?</summary><p>В Telegram деликатные медиафайлы скрываются в соответствии с настройкой вашего аккаунта и остаются закрытыми, пока вы на них не нажмёте.</p></details>
+      <details><summary>Когда приложение можно будет установить?</summary><p>Birgapp тестируется. В Google Play и App Store его пока нет; приложение появится в обоих магазинах. Если у вас уже сейчас есть вопрос, загляните на <a href="/ru/support/">страницу поддержки</a>.</p></details>
+    </div>
+  </section>
+
+  <section id="whole" class="whole" aria-label="Весь сад, вид сверху">
+    <picture class="still"><source media="(max-aspect-ratio: 9/10)" type="image/avif" srcset="/garden/img/whole-phone.avif"><source type="image/avif" srcset="/garden/img/whole-desk.avif"><source media="(max-aspect-ratio: 9/10)" srcset="/garden/img/whole-phone.webp"><img src="/garden/img/whole-desk.webp" alt="Сад сверху: одна большая вышивка сюзане, в центре — знак Birgapp." loading="lazy"></picture>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="last">Все ваши мессенджеры в одном месте.</p>
+  <nav aria-label="Поддержка, политика и условия"><a href="/ru/support/">Поддержка</a><a href="/ru/privacy/">Политика конфиден­циальности</a><a href="/ru/terms/">Условия использования</a></nav>
+  <nav class="langs" aria-label="Язык"><a href="/" lang="en" hreflang="en">English</a><a href="/ru/" lang="ru" hreflang="ru" aria-current="page">Русский</a><a href="/uz/" lang="uz" hreflang="uz">O‘zbekcha</a></nav>
+  <p class="notice"><b>Birgapp — неофициальное приложение.</b> Оно не создано компаниями Telegram, WhatsApp или Meta, не связано с ними и не одобрено ими. С Telegram приложение использует Telegram API и является частью экосистемы Telegram. На картинках этой страницы показан дизайн приложения. Люди, имена и сообщения на них вымышлены.</p>
+</footer>
+</body>
+</html>

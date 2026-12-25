@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+  try {
+    sessionStorage.setItem('home', 'silk');
+    if (sessionStorage.getItem('chosen')) { sessionStorage.removeItem('chosen'); history.replaceState(null, '', '/' + location.search + location.hash); }
+  } catch (e) {}
+</script>
+<title>Birgapp: all your messengers in one place</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Birgapp">
+<meta property="og:title" content="Birgapp: all your messengers in one place">
+<meta property="og:description" content="All your messengers in one place. Birgapp brings Telegram and WhatsApp into one inbox, with several accounts of each; more messengers are in progress. An unofficial app. In testing: not in Google Play or the App Store yet.">
+<meta property="og:url" content="https://birgapp.uz/">
+<meta property="og:image" content="https://birgapp.uz/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="All your messengers in one place. Birgapp brings Telegram and WhatsApp into one inbox, with several accounts of each; more messengers are in progress. An unofficial app. In testing: not in Google Play or the App Store yet.">
+<meta name="theme-color" content="#FFB51F">
+<link rel="canonical" href="https://birgapp.uz/">
+<link rel="alternate" hreflang="en" href="https://birgapp.uz/">
+<link rel="alternate" hreflang="ru" href="https://birgapp.uz/ru/">
+<link rel="alternate" hreflang="uz" href="https://birgapp.uz/uz/">
+<link rel="alternate" hreflang="x-default" href="https://birgapp.uz/">
+<link rel="icon" href="/silk/img/logo.svg" type="image/svg+xml">
+<script>
+/* The moving page needs WebGL2, a recent browser and a reader who does not mind motion or data. While it gets ready ("will"), the still pictures below the first view are not fetched; if it does not come, or the reader is quicker, they return. The first view waits for the silk to shoot in; after about two seconds ("wait") its picture stands in, and the moving silk takes over from it. */
+(function (r) {
+  var calm = matchMedia('(prefers-reduced-motion: reduce)').matches, save = navigator.connection && navigator.connection.saveData;
+  if (calm || save || !window.WebGL2RenderingContext || !window.ResizeObserver) return;
+  r.className = 'will';
+  var late = function () { if (!r.classList.contains('live')) r.classList.remove('will'); };
+  setTimeout(function () { r.classList.add('wait'); }, 2200); setTimeout(late, 7000); addEventListener('error', late); addEventListener('scroll', function s() { if (scrollY > innerHeight * .4) { late(); removeEventListener('scroll', s); } }, { passive: true });
+})(document.documentElement);
+</script>
+<link rel="stylesheet" href="/silk/css/page.css">
+<link rel="stylesheet" href="/silk/css/live.css">
+<script defer src="/silk/thread.js" onerror="document.documentElement.className=''"></script>
+</head>
+<body data-pictures="/silk/img/en/">
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="silk" aria-hidden="true"></canvas>
+
+<header class="mast">
+  <a class="brand tag" href="#top" aria-label="Birgapp, home"><img src="/silk/img/logo.svg" width="28" height="28" alt=""><span>Birgapp</span></a>
+  <div class="menu tag">
+    <nav class="places" aria-label="On this page"><a href="#what">What you can do</a><a href="#privacy">Your privacy</a><a href="#money">How it makes money</a><a href="#questions">Questions</a></nav>
+    <ul class="langs" aria-label="Language"><li><a href="/" lang="en" hreflang="en" aria-current="page" title="English">EN</a></li><li><a href="/ru/" lang="ru" hreflang="ru" title="Русский">RU</a></li><li><a href="/uz/" lang="uz" hreflang="uz" title="O‘zbekcha">UZ</a></li></ul>
+    <details class="jump"><summary aria-label="On this page"><i></i></summary><nav aria-label="On this page"><a href="#what">What you can do</a><a href="#privacy">Your privacy</a><a href="#money">How it makes money</a><a href="#questions">Questions</a></nav></details>
+  </div>
+</header>
+
+<main id="main">
+<section class="chapter hero saffron" id="top" data-chapter>
+  <div class="pin">
+    <h1 style="--n:12"><span>All your</span> <span>messengers</span> <span>in one place</span></h1>
+  </div>
+  <div class="pin over">
+    <div class="foot reveal">
+      <p class="lede">Birgapp brings Telegram and WhatsApp into one inbox, with several accounts of each. An unofficial app.</p>
+      <p class="tag"><strong>In testing.</strong> Birgapp is not in Google Play or the App Store yet. It is coming to both.</p>
+    </div>
+  </div>
+  <picture class="still"><source media="(max-aspect-ratio: 1/1)" srcset="/silk/img/still-hero-tall.avif" type="image/avif"><source media="(max-aspect-ratio: 1/1)" srcset="/silk/img/still-hero-tall.webp"><source srcset="/silk/img/still-hero.avif" type="image/avif"><img src="/silk/img/still-hero.webp" alt="" width="1440" height="900" fetchpriority="high"></picture>
+</section>
+
+<section class="chapter weave saffron" data-chapter aria-label="The name">
+  <div class="pin over">
+    <div class="woven-label reveal">
+      <p class="word"><b lang="uz">bir</b><span>one</span></p>
+      <p class="word"><b lang="uz">gap</b><span>talk</span></p>
+      <p class="made">The name is Uzbek. So is the cloth.</p>
+    </div>
+  </div>
+  <picture class="still"><img src="/silk/img/still-cloth.webp" alt="" width="1440" height="900" loading="lazy"></picture>
+</section>
+
+<section class="chapter inbox teal" id="what" data-chapter>
+  <div class="pin">
+    <div class="words reveal">
+      <h2 class="mid">Every messenger and account, one inbox</h2>
+      <p>Add your Telegram and WhatsApp accounts, several of each, and see all their chats together. The colour on a chat’s picture shows which account it belongs to.</p>
+    </div>
+  </div>
+  <picture class="still"><source srcset="/silk/img/en/still-inbox.avif" type="image/avif"><img src="/silk/img/en/still-inbox.webp" width="1000" height="1125" loading="lazy" alt="The Birgapp inbox on a phone: one list of chats from three accounts, Main, Studio and Shop. Each chat’s picture carries a small badge in the colour of its account."></picture>
+</section>
+
+<section class="chapter reply teal" data-chapter>
+  <div class="pin">
+    <div class="words reveal">
+      <h2>Reply from the right account</h2>
+      <p class="accounts"><span class="tag main">Main</span><span class="tag shop">Shop</span><span class="tag studio" id="studio">Studio</span></p>
+      <p>Dilnoza writes to Studio, so Studio answers. Send messages, photos, videos, files and voice messages, and forward a message from one messenger to another.</p>
+    </div>
+  </div>
+  <picture class="still"><source srcset="/silk/img/en/still-reply.avif" type="image/avif"><img src="/silk/img/en/still-reply.webp" width="1000" height="1125" loading="lazy" alt="A conversation with Dilnoza Yusupova on a phone. The replies are orange, the colour of the Studio account."></picture>
+</section>
+
+<section class="chapter history magenta" data-chapter>
+  <div class="pin">
+    <div class="words reveal">
+      <h2 class="mid">A private history, kept on your phone</h2>
+      <p>You choose for each account whether it is on, and in the storage settings how long copies are kept: from 1 month to no limit.</p>
+    </div>
+  </div>
+  <picture class="still"><img src="/silk/img/still-history.webp" width="1000" height="1000" loading="lazy" alt=""></picture>
+</section>
+
+<section class="chapter backup magenta" data-chapter>
+  <div class="pin">
+    <div class="words reveal">
+      <h2 class="long">An encrypted backup, with a key only you hold</h2>
+      <p>Back up that history, if you want to. The backup is encrypted on your phone with a key only you hold.</p>
+      <h3>A lock on the app</h3>
+      <p>Lock the app with a passcode, fingerprint or face.</p>
+    </div>
+  </div>
+  <picture class="still"><img src="/silk/img/still-backup.webp" width="1000" height="1000" loading="lazy" alt=""></picture>
+</section>
+
+<section class="chapter veil white" id="privacy" data-chapter>
+  <div class="pin over">
+    <h2 class="statement reveal" style="--n:9"><span>We cannot</span> <span>read your</span> <span>messages</span></h2>
+    <div class="under reveal"><p>They travel between your phone and Telegram and WhatsApp.</p><p class="direct">While Birgapp is open, your phone talks to them directly. On Android, also while it is closed.</p></div>
+  </div>
+  <picture class="still"><source media="(max-aspect-ratio: 1/1)" srcset="/silk/img/still-veil-tall.webp"><img src="/silk/img/still-veil.webp" alt="" width="1440" height="900" loading="lazy"></picture>
+</section>
+
+<section class="chapter plain white" data-chapter>
+  <div class="sheet">
+    <div class="facts" data-sewn>
+      <details open><summary><h3>Your messages</h3></summary><p>We do not collect your phone’s contacts, your login codes and passwords, or the text of your messages.</p></details>
+      <details open class="first"><summary><h3>WhatsApp alerts on iPhone</h3></summary><p>While Birgapp is closed, our server keeps WhatsApp connected and alerts you when a message comes. For this it holds your WhatsApp number, and it sees who wrote and when, but not what. New messages wait there, still encrypted, for 7 days at most. This is on by default, and you can turn it off for each account.</p></details>
+      <details open><summary><h3>Kept history</h3></summary><p>The kept history stays on your phone, and its messages are stored encrypted.</p></details>
+      <details open><summary><h3>Never kept</h3></summary><p>Some messages are never kept: secret chats, disappearing, self-destructing and view-once messages, and chats or messages the sender protected from saving.</p></details>
+      <details open><summary><h3>Ads and tracking</h3></summary><p>We show no ads of our own, do not track you across apps and do not study how you use the app. Crash reports are sent only if you agree.</p></details>
+      <details open><summary><h3>Deleting</h3></summary><p>You can delete the kept history for one chat, for one account, or all of it.</p></details>
+    </div>
+    <p class="policy"><a href="/privacy/">Read the privacy policy</a></p>
+    <div class="money" id="money" data-sewn>
+      <h2 class="long">Birgapp is free and shows no ads of its own.</h2>
+      <p>Telegram shows sponsored messages in some public channels, in bots and in search, and requires apps to display them. Birgapp earns nothing from them and has no source of income.</p>
+    </div>
+    <div class="questions" id="questions" data-sewn>
+      <h2>Plain questions</h2>
+      <div class="list">
+        <details open><summary>Is it official?</summary><p>No. Birgapp is an unofficial app. It is not made by, affiliated with or endorsed by Telegram, WhatsApp or Meta. With Telegram it uses the Telegram API and is part of the Telegram ecosystem. WhatsApp does not support unofficial apps and may limit an account that uses one; the terms of use explain this.</p></details>
+        <details><summary>Which messengers work today?</summary><p>Telegram and WhatsApp, with several accounts of each. More messengers are in progress, and this page will name each one when it is ready.</p></details>
+        <details><summary>Can I report a message or block someone?</summary><p>Yes. You can report messages and chats to the messaging service from inside the app, and block and unblock people.</p></details>
+        <details><summary>What happens with sensitive media?</summary><p>On Telegram, sensitive media follows your account’s own setting and stays covered until you tap it.</p></details>
+        <details><summary>When can I get it?</summary><p>Birgapp is in testing. It is not in Google Play or the App Store yet; it is coming to both. If you have a question in the meantime, write to <a href="mailto:abubakr@rentzor.uz">abubakr@rentzor.uz</a>.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="chapter finale ink" data-chapter>
+  <div class="closing">
+    <div class="stage"><picture class="still"><img src="/silk/img/still-logo.webp" width="1000" height="1000" loading="lazy" alt=""></picture></div>
+    <div class="words">
+      <h2 class="end" style="--n:9"><span lang="uz">Bir gap.</span> <span>One talk.</span></h2>
+      <p>Now with Telegram and WhatsApp. More in progress.</p>
+      <p class="tag"><strong>In testing.</strong> Birgapp is not in Google Play or the App Store yet. It is coming to both.</p>
+    </div>
+  </div>
+  <footer>
+    <p class="notice"><strong>Birgapp is an unofficial app.</strong> It is not made by, affiliated with or endorsed by Telegram, WhatsApp or Meta. With Telegram it uses the Telegram API and is part of the Telegram ecosystem. The pictures on this page show the app’s design. The people, names and messages in them are made up.</p>
+    <ul aria-label="Support, policy and terms"><li><a href="/support/">Support</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/terms/">Terms of use</a></li></ul>
+    <ul aria-label="Language"><li><a href="/" lang="en" hreflang="en" aria-current="page">English</a></li><li><a href="/ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/uz/" lang="uz" hreflang="uz">O‘zbekcha</a></li></ul>
+  </footer>
+</section>
+</main>
+</body>
+</html>

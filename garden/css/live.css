@@ -1,0 +1,45 @@
+/* The walk. The canvas stands still behind the page; the page scrolls as any page does. */
+.live #garden { display: block; position: fixed; left: 0; top: 0; width: 100%; height: 100vh; height: 100lvh; z-index: -2; background: var(--night); }
+.live .still { display: none; }
+.live .hero .still { display: block; position: fixed; height: 100vh; height: 100lvh; z-index: -1; transition: opacity .9s; }
+.live .hero .still img { scale: 1.036; }
+.live.ready .hero .still { opacity: 0; visibility: hidden; transition: opacity .9s, visibility 0s .9s; }
+.live .mast { position: fixed; }
+.mast::before { content: ""; position: absolute; inset: 0 0 -56px; z-index: -1; background: linear-gradient(rgb(6 12 34 / .92), rgb(6 12 34 / .84) 34%, rgb(6 12 34 / .52) 62%, rgb(6 12 34 / .16) 84%, transparent); pointer-events: none; }
+.live .mast::before { background: linear-gradient(rgb(6 12 34 / .985) 47%, rgb(6 12 34 / .9) 59%, rgb(6 12 34 / .5) 76%, rgb(6 12 34 / .16) 89%, transparent); transition: opacity .3s; }   /* the page's words slide under the header without mixing with its own */
+.live .mast { transition: transform .55s var(--out); }
+.live .mast.away:not(:focus-within) { transform: translateY(-140%); }
+.live .mast::before { animation: veil linear both; animation-timeline: scroll(root); animation-range: 10vh 60vh; }
+.live .talks, .live .what { background: none; }
+.live .flat { display: none; }
+.live .hero { min-height: 100vh; min-height: 100svh; }
+.live .talks { min-height: 96vh; min-height: 96svh; }
+.live .one { height: 126vh; height: 126svh; }
+.live .gloss::before { display: none; }                  /* the canvas draws this shade */
+.live .one .pin { position: sticky; top: 0; height: 100vh; height: 100svh; }
+.live .what { height: 268vh; height: 268svh; padding: 0; }
+.live .what .pin { position: sticky; top: 0; height: 100vh; height: 100svh; display: flex; flex-direction: column; justify-content: center; padding: 0 var(--edge); }
+.live .panels { display: grid; }
+.live .panel { grid-area: 1 / 1; align-self: end; width: min(41vw, max(27em, 31vw)); max-width: none; opacity: 0; pointer-events: none; transform: translateY(26px); transition: opacity .3s, transform .5s var(--out); }
+.live .panel.on { opacity: 1; pointer-events: auto; transform: none; transition: opacity .6s .16s, transform .9s .16s var(--out); }
+.live .whole { height: 106vh; height: 106svh; }
+.live .foot { background: linear-gradient(rgb(6 12 34 / 0), var(--night) 90px); padding-top: calc(9vh + 60px); }
+/* Safari before 26 and Firefox cannot tie an animation to the scroll: there these words come and go at their time. */
+@supports not (animation-timeline: view()) {
+  .live .mast:not(.down)::before { opacity: .6; }
+  .live .gloss { opacity: 0; transition: opacity .35s; }
+  .live .gloss.on { opacity: 1; }
+}
+@supports (animation-timeline: view()) {
+  .live .rise { animation: rise linear both; animation-timeline: view(); animation-range: entry 8% entry 62%; }
+  .live .one { view-timeline: --one; }
+  .live .gloss { animation: rise linear both, fade linear forwards; animation-timeline: --one, --one; animation-range: entry 84% entry 100%, exit 0% exit 9%; }
+  .live .what { view-timeline: --what; }
+  .live .panels, .live .count { animation: leave linear both; animation-timeline: --what; animation-range: exit 4% exit 42%; }
+  .live .hero .words, .live .hero .base { animation: leave linear both; animation-timeline: scroll(root); animation-range: 4vh 40vh; }
+  .live .hero .base { animation-range: 0vh 22vh; }
+}
+@keyframes veil { from { opacity: .6; } }
+@keyframes rise { from { opacity: 0; transform: translateY(46px); } }
+@keyframes fade { to { opacity: 0; } }
+@keyframes leave { to { opacity: 0; transform: translateY(-34px); } }
